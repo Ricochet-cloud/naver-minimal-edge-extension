@@ -43,3 +43,19 @@
 - **네이버 검색 결과 및 하위 서비스**: 기존 네이버 페이지(`search.naver.com`, `mail.naver.com` 등) 그대로 유지
 - **권한**: Manifest V3 정적 리다이렉트(`declarativeNetRequest`) 규칙 및 날씨 API 조회를 위한 최소한의 도메인 권한만 사용
 - 확장 프로그램을 비활성화하거나 삭제하면 원래의 네이버 홈으로 즉시 복구됩니다.
+
+---
+
+## 📦 배포 (Edge Add-ons)
+
+`main`에 push한다고 바로 배포되지 않고, **버전 태그를 올릴 때만** GitHub Actions가 스토어에 제출합니다.
+
+1. `manifest.json`의 `version`을 올리고 커밋 (예: `1.2.0`)
+2. 같은 버전으로 태그를 만들어 push
+
+```powershell
+git tag v1.2.0
+git push origin main --tags
+```
+
+태그와 `manifest.json` 버전이 다르면 배포가 중단됩니다. Actions 탭에서 **Run workflow**로 수동 배포도 할 수 있습니다.

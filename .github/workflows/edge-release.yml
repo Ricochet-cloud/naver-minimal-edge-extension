@@ -1,13 +1,16 @@
-
 name: Publish Edge Extension
 
+# main에 push할 때마다 배포하지 않고, 버전 태그를 올렸을 때(또는 수동 실행)만 배포한다.
+#   1) 로컬에서 manifest.json의 version을 올리고 커밋
+#   2) git tag v1.2.0  →  git push origin main --tags
 on:
   push:
-    branches:
-      - main
+    tags:
+      - "v*"
+  workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   publish:
@@ -17,54 +20,29 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      # 1. manifest.json 버전 자동 증가
-      - name: Bump manifest version
+      # 1. 태그와 manifest.json 버전이 같은지 확인 (실수로 버전을 안 올린 채 배포하는 것 방지)
+      - name: Check manifest version
         run: |
-          python3 - <<'PY'
-          import json
+          VERSION=$(python3 -c "import json; print(json.load(open('manifest.json', encoding='utf-8'))['version'])")
+          echo "manifest version: $VERSION"
+          if [ "${GITHUB_REF_TYPE}" = "tag" ] && [ "${GITHUB_REF_NAME}" != "v${VERSION}" ]; then
+            echo "::error::태그(${GITHUB_REF_NAME})와 manifest 버전(v${VERSION})이 다릅니다."
+            exit 1
+          fi
 
-          path = "manifest.json"
-
-          with open(path, "r", encoding="utf-8") as f:
-              manifest = json.load(f)
-
-          version = manifest["version"]
-          parts = version.split(".")
-
-          parts[-1] = str(int(parts[-1]) + 1)
-          new_version = ".".join(parts)
-
-          manifest["version"] = new_version
-
-          with open(path, "w", encoding="utf-8") as f:
-              json.dump(manifest, f, indent=2, ensure_ascii=False)
-              f.write("\n")
-
-          print(f"Version: {version} -> {new_version}")
-          PY
-
-      # 2. 변경된 manifest.json GitHub에 반영
-      - name: Commit version update
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git add manifest.json
-          git commit -m "chore: bump extension version" || exit 0
-          git push
-
-      # 3. 확장 프로그램 ZIP 생성
+      # 2. 확장 프로그램 ZIP 생성
       - name: Create extension ZIP
         run: |
           mkdir -p release
           zip -r release/edge-extension.zip . \
             -x ".git/*" \
                ".github/*" \
+               ".gitignore" \
+               "_metadata/*" \
                "release/*" \
-               "README.md" \
                "*.md"
 
-      # 4. Edge Add-ons 스토어 업데이트 제출
+      # 3. Edge Add-ons 스토어 업데이트 제출
       - name: Publish to Microsoft Edge Add-ons
         uses: wdzeng/edge-addon@v2
         with:
