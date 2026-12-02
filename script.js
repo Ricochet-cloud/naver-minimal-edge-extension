@@ -52,6 +52,33 @@ const i18n = {
     wSnow: "눈",
     wThunder: "뇌우",
     wClouds: "구름",
+    finance: "증권",
+    papago: "파파고",
+    calendar: "캘린더",
+    sports: "스포츠",
+    focusSearch: "검색창으로",
+    suggestionsLabel: "추천 검색어",
+    autocomplete: "검색어 자동완성",
+    on: "켜기",
+    off: "끄기",
+    originalHome: "원래 네이버 홈",
+    shortcuts: "바로가기",
+    shortcutsHint: "체크한 항목만 표시돼요. 화살표로 순서를 바꿀 수 있어요.",
+    moveUp: "위로",
+    moveDown: "아래로",
+    removeShortcut: "삭제",
+    shortcutNamePh: "이름 (예: 깃허브)",
+    shortcutUrlPh: "주소 (예: github.com)",
+    addShortcut: "바로가기 추가",
+    nameRequired: "이름을 입력해 주세요.",
+    invalidUrl: "http 또는 https 주소를 입력해 주세요.",
+    shortcutLimit: "직접 추가한 바로가기는 최대 12개까지예요.",
+    sync: "설정 동기화",
+    syncOn: "브라우저에 로그인하고 동기화를 켜 두면 다른 PC와 설정이 자동으로 맞춰져요. 배경 이미지는 이 PC에만 저장돼요.",
+    syncOff: "이 환경에서는 동기화를 사용할 수 없어요.",
+    resetSettings: "설정 초기화",
+    resetConfirm: "한 번 더 누르면 모든 설정이 초기화돼요",
+    resetDone: "설정을 초기화했어요.",
     dailyMessages: [
       "오늘도 화이팅! 당신은 충분히 잘하고 있어요.",
       "새로운 하루가 시작됐어요. 긍정적으로 즐겨봐요!",
@@ -124,6 +151,33 @@ const i18n = {
     wSnow: "Snow",
     wThunder: "Thunderstorm",
     wClouds: "Cloudy",
+    finance: "Finance",
+    papago: "Papago",
+    calendar: "Calendar",
+    sports: "Sports",
+    focusSearch: "Focus search",
+    suggestionsLabel: "Search suggestions",
+    autocomplete: "Search Suggestions",
+    on: "On",
+    off: "Off",
+    originalHome: "Original NAVER home",
+    shortcuts: "Shortcuts",
+    shortcutsHint: "Only checked items are shown. Use the arrows to reorder.",
+    moveUp: "Move up",
+    moveDown: "Move down",
+    removeShortcut: "Remove",
+    shortcutNamePh: "Name (e.g. GitHub)",
+    shortcutUrlPh: "URL (e.g. github.com)",
+    addShortcut: "Add shortcut",
+    nameRequired: "Please enter a name.",
+    invalidUrl: "Please enter an http or https URL.",
+    shortcutLimit: "You can add up to 12 custom shortcuts.",
+    sync: "Settings Sync",
+    syncOn: "Sign in to your browser and turn on sync to keep settings in step across PCs. The background image stays on this PC.",
+    syncOff: "Sync isn't available here.",
+    resetSettings: "Reset settings",
+    resetConfirm: "Click again to reset all settings",
+    resetDone: "Settings have been reset.",
     dailyMessages: [
       "You're doing great today! Keep it up!",
       "A new day has begun. Enjoy it with positivity!",
@@ -196,6 +250,33 @@ const i18n = {
     wSnow: "雪",
     wThunder: "雷雨",
     wClouds: "曇り",
+    finance: "証券",
+    papago: "Papago",
+    calendar: "カレンダー",
+    sports: "スポーツ",
+    focusSearch: "検索欄へ",
+    suggestionsLabel: "検索候補",
+    autocomplete: "検索候補",
+    on: "オン",
+    off: "オフ",
+    originalHome: "元のNAVERホーム",
+    shortcuts: "ショートカット",
+    shortcutsHint: "チェックした項目だけが表示されます。矢印で並べ替えできます。",
+    moveUp: "上へ",
+    moveDown: "下へ",
+    removeShortcut: "削除",
+    shortcutNamePh: "名前 (例: GitHub)",
+    shortcutUrlPh: "URL (例: github.com)",
+    addShortcut: "ショートカットを追加",
+    nameRequired: "名前を入力してください。",
+    invalidUrl: "http または https のURLを入力してください。",
+    shortcutLimit: "追加できるショートカットは最大12個です。",
+    sync: "設定の同期",
+    syncOn: "ブラウザにログインして同期をオンにすると、他のPCと設定が自動で揃います。背景画像はこのPCにのみ保存されます。",
+    syncOff: "この環境では同期を利用できません。",
+    resetSettings: "設定をリセット",
+    resetConfirm: "もう一度押すとすべての設定がリセットされます",
+    resetDone: "設定をリセットしました。",
     dailyMessages: [
       "今日も頑張ってください！素晴らしい一日になります。",
       "新しい一日が始まりました。楽しく過ごしましょう！",
@@ -268,6 +349,33 @@ const i18n = {
     wSnow: "雪",
     wThunder: "雷雨",
     wClouds: "多云",
+    finance: "证券",
+    papago: "Papago",
+    calendar: "日历",
+    sports: "体育",
+    focusSearch: "聚焦搜索框",
+    suggestionsLabel: "搜索建议",
+    autocomplete: "搜索建议",
+    on: "开启",
+    off: "关闭",
+    originalHome: "原版 NAVER 首页",
+    shortcuts: "快捷方式",
+    shortcutsHint: "只显示勾选的项目。可用箭头调整顺序。",
+    moveUp: "上移",
+    moveDown: "下移",
+    removeShortcut: "删除",
+    shortcutNamePh: "名称 (例: GitHub)",
+    shortcutUrlPh: "网址 (例: github.com)",
+    addShortcut: "添加快捷方式",
+    nameRequired: "请输入名称。",
+    invalidUrl: "请输入 http 或 https 网址。",
+    shortcutLimit: "最多可添加 12 个自定义快捷方式。",
+    sync: "设置同步",
+    syncOn: "登录浏览器并开启同步后，设置会在多台电脑间自动同步。背景图像仅保存在这台电脑上。",
+    syncOff: "此环境无法使用同步。",
+    resetSettings: "重置设置",
+    resetConfirm: "再点击一次将重置所有设置",
+    resetDone: "设置已重置。",
     dailyMessages: [
       "今天也要加油！你正在做得很好。",
       "新的一天开始了。让我们积极地享受它！",
@@ -294,54 +402,200 @@ const i18n = {
 };
 
 /* =========================================================
+   설정 저장소
+   - 화면에는 localStorage 값을 바로 적용해서 깜빡임 없이 표시
+   - 같은 값을 chrome.storage.sync에도 올려서 다른 PC와 동기화
+   - 배경 이미지, 날씨/응원문구 캐시는 이 PC에만 저장 (sync 용량 제한)
+   ========================================================= */
+
+const LS_PREFIX = "naver_minimal_";
+
+// 기존 사용자의 설정이 그대로 유지되도록 localStorage 키 이름은 예전과 동일하게 사용
+const SETTING_DEFS = {
+  lang: { key: "lang", def: "ko" },
+  timeFormat: { key: "time_format", def: "24h" },
+  clockFont: { key: "clock_font", def: "inter" },
+  clockColor: { key: "clock_color", def: "#f2f3f5" },
+  dateColor: { key: "date_color", def: "#858994" },
+  messageColor: { key: "message_color", def: "#03c75a" },
+  serviceColor: { key: "service_color", def: "#a2a6b0" },
+  bgColor: { key: "bg_color", def: "#101114" },
+  bgOpacity: { key: "bg_opacity", def: "100" },
+  autocomplete: { key: "autocomplete", def: "on" },
+  shortcuts: { key: "shortcuts", def: "" }
+};
+const SETTING_NAMES = Object.keys(SETTING_DEFS);
+const BG_IMAGE_KEY = "naver_minimal_bg_image";
+
+function getSetting(name) {
+  const def = SETTING_DEFS[name];
+  const value = localStorage.getItem(LS_PREFIX + def.key);
+  return value === null ? def.def : value;
+}
+
+function setSetting(name, value) {
+  const def = SETTING_DEFS[name];
+  try {
+    if (value === null || value === undefined) {
+      localStorage.removeItem(LS_PREFIX + def.key);
+    } else {
+      localStorage.setItem(LS_PREFIX + def.key, String(value));
+    }
+  } catch (error) {
+    console.warn("설정 저장 실패:", error);
+  }
+  scheduleSyncPush();
+}
+
+function snapshotSettings() {
+  const values = {};
+  for (const name of SETTING_NAMES) {
+    const value = localStorage.getItem(LS_PREFIX + SETTING_DEFS[name].key);
+    if (value !== null) values[name] = value;
+  }
+  return values;
+}
+
+function writeSnapshot(values) {
+  for (const name of SETTING_NAMES) {
+    const key = LS_PREFIX + SETTING_DEFS[name].key;
+    const value = values ? values[name] : undefined;
+    if (typeof value === "string") localStorage.setItem(key, value);
+    else localStorage.removeItem(key);
+  }
+}
+
+// 키 순서와 상관없이 비교할 수 있도록 정해진 순서로 문자열화
+function canonical(values) {
+  return JSON.stringify(SETTING_NAMES.map(name => [name, values?.[name] ?? null]));
+}
+
+/* ---------- chrome.storage.sync 동기화 ---------- */
+
+const syncStorage = (() => {
+  try {
+    return (typeof chrome !== "undefined" && chrome.storage && chrome.storage.sync) ? chrome.storage.sync : null;
+  } catch (e) {
+    return null;
+  }
+})();
+const SYNC_KEY = "naver_minimal_settings";
+const SYNC_DEBOUNCE = 1000; // 슬라이더·색상 드래그 중에 쓰기 한도를 넘지 않도록 묶어서 전송
+
+let syncTimer = null;
+let lastPushedAt = 0;
+
+function scheduleSyncPush() {
+  if (!syncStorage) return;
+  clearTimeout(syncTimer);
+  syncTimer = setTimeout(pushSettingsNow, SYNC_DEBOUNCE);
+}
+
+async function pushSettingsNow() {
+  clearTimeout(syncTimer);
+  syncTimer = null;
+  if (!syncStorage) return;
+  const updatedAt = Date.now();
+  lastPushedAt = updatedAt;
+  try {
+    await syncStorage.set({ [SYNC_KEY]: { values: snapshotSettings(), updatedAt } });
+  } catch (error) {
+    console.warn("설정 동기화 실패:", error);
+  }
+}
+
+function applyRemoteSettings(remote) {
+  const values = remote && remote.values ? remote.values : {};
+  if (canonical(values) === canonical(snapshotSettings())) return;
+  writeSnapshot(values);
+  applyAllSettings();
+}
+
+async function initSync() {
+  if (!syncStorage) return;
+  try {
+    const result = await syncStorage.get(SYNC_KEY);
+    const remote = result ? result[SYNC_KEY] : null;
+    if (remote && remote.values) {
+      applyRemoteSettings(remote); // 이미 동기화된 설정이 있으면 그걸 따름
+    } else {
+      await pushSettingsNow(); // 처음이면 이 PC 설정을 올림
+    }
+  } catch (error) {
+    console.warn("동기화 설정을 불러오지 못했습니다:", error);
+  }
+
+  chrome.storage.onChanged.addListener((changes, area) => {
+    if (area !== "sync" || !changes[SYNC_KEY]) return;
+    const remote = changes[SYNC_KEY].newValue;
+    if (!remote) return;
+    if (syncTimer) return; // 이 PC에서 바꾼 값이 아직 전송 전이면 이 PC 값이 우선
+    if ((remote.updatedAt || 0) <= lastPushedAt) return; // 내가 보낸 값의 메아리 또는 더 오래된 값
+    applyRemoteSettings(remote);
+  });
+}
+
+/* =========================================================
    현재 언어 및 UI 요소 선택
    ========================================================= */
 
-let currentLanguage = localStorage.getItem("naver_minimal_lang") || "ko";
+let currentLanguage = getSetting("lang");
 
 function t(key) {
-  return i18n[currentLanguage]?.[key] || i18n.ko[key] || key;
+  return i18n[currentLanguage]?.[key] ?? i18n.ko[key] ?? key;
 }
 
-const clockElement = document.getElementById("clock");
-const ampmElement = document.getElementById("ampm");
-const dateElement = document.getElementById("date");
-const queryInput = document.getElementById("query");
-const clearButton = document.getElementById("clearButton");
-const dailyMessageElement = document.getElementById("dailyMessage");
-const searchLabel = document.querySelector('label[for="query"]');
-const searchArea = document.querySelector(".search-area");
-const hintText = document.querySelector(".hint span");
+const $ = id => document.getElementById(id);
 
-const weatherBadge = document.getElementById("weatherBadge");
-const weatherIcon = document.getElementById("weatherIcon");
-const weatherTemp = document.getElementById("weatherTemp");
-const weatherDesc = document.getElementById("weatherDesc");
-const weatherCity = document.getElementById("weatherCity");
+const clockElement = $("clock");
+const ampmElement = $("ampm");
+const dateElement = $("date");
+const searchForm = $("searchForm");
+const queryInput = $("query");
+const clearButton = $("clearButton");
+const suggestionsList = $("suggestions");
+const dailyMessageElement = $("dailyMessage");
+const servicesNav = $("servicesNav");
 
-const settingsPanel = document.getElementById("settingsPanel");
-const settingsToggle = document.getElementById("settingsToggle");
-const settingsClose = document.getElementById("settingsClose");
+const weatherBadge = $("weatherBadge");
+const weatherIcon = $("weatherIcon");
+const weatherTemp = $("weatherTemp");
+const weatherDesc = $("weatherDesc");
+const weatherCity = $("weatherCity");
+
+const settingsPanel = $("settingsPanel");
+const settingsToggle = $("settingsToggle");
+const settingsClose = $("settingsClose");
+const originalHomeLink = $("originalHomeLink");
 const langButtons = document.querySelectorAll(".lang-btn");
-const bgColorInput = document.getElementById("bgColorInput");
-const bgOpacitySlider = document.getElementById("bgOpacitySlider");
-const opacityValue = document.getElementById("opacityValue");
-const bgImageInput = document.getElementById("bgImageInput");
-const clearBgBtn = document.getElementById("clearBgBtn");
-const bodyElement = document.getElementById("bodyElement");
+const acButtons = document.querySelectorAll(".format-btn[data-ac]");
+const bgColorInput = $("bgColorInput");
+const bgOpacitySlider = $("bgOpacitySlider");
+const opacityValue = $("opacityValue");
+const opacityControl = document.querySelector(".opacity-control");
+const bgImageInput = $("bgImageInput");
+const bgImageStatus = $("bgImageStatus");
+const clearBgBtn = $("clearBgBtn");
+const bodyElement = $("bodyElement");
 
 const fontButtons = document.querySelectorAll(".font-btn");
-const formatButtons = document.querySelectorAll(".format-btn");
-const clockColorInput = document.getElementById("clockColorInput");
-const dateColorInput = document.getElementById("dateColorInput");
-const messageColorInput = document.getElementById("messageColorInput");
-const serviceColorInput = document.getElementById("serviceColorInput");
+const formatButtons = document.querySelectorAll(".format-btn[data-format]");
+const COLOR_INPUTS = {
+  clockColor: $("clockColorInput"),
+  dateColor: $("dateColorInput"),
+  messageColor: $("messageColorInput"),
+  serviceColor: $("serviceColorInput")
+};
 
-const LOCALES = { ko: "ko-KR", en: "en-US", ja: "ja-JP", zh: "zh-CN" };
+const shortcutList = $("shortcutList");
+const shortcutAddForm = $("shortcutAddForm");
+const shortcutNameInput = $("shortcutNameInput");
+const shortcutUrlInput = $("shortcutUrlInput");
+const shortcutAddBtn = $("shortcutAddBtn");
+const shortcutStatus = $("shortcutStatus");
 
-function getLocale() {
-  return LOCALES[currentLanguage] || LOCALES.ko;
-}
+const resetBtn = $("resetBtn");
+const resetStatus = $("resetStatus");
 
 const fontMap = {
   inter: '"Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
@@ -356,6 +610,19 @@ const fontMap = {
   syne: '"Syne", sans-serif'
 };
 
+const LOCALES = { ko: "ko-KR", en: "en-US", ja: "ja-JP", zh: "zh-CN" };
+
+function getLocale() {
+  return LOCALES[currentLanguage] || LOCALES.ko;
+}
+
+function setStatus(element, message, ok = false) {
+  if (!element) return;
+  element.textContent = message || "";
+  element.hidden = !message;
+  element.classList.toggle("ok", !!ok);
+}
+
 /* =========================================================
    시간 및 날짜 업데이트
    ========================================================= */
@@ -369,7 +636,7 @@ function getDateString(date) {
 
 function updateDateTime() {
   const now = new Date();
-  const timeFormat = localStorage.getItem("naver_minimal_time_format") || "24h";
+  const timeFormat = getSetting("timeFormat");
 
   if (timeFormat === "12h") {
     const hours = now.getHours();
@@ -419,68 +686,60 @@ function updateDailyMessage() {
    언어 변경
    ========================================================= */
 
+function setText(id, key) {
+  const el = $(id);
+  if (el) el.textContent = t(key);
+}
+
 function updateUITexts() {
-  // Settings 패널 텍스트
-  document.getElementById("settingsTitle").textContent = t("settings");
-  document.getElementById("langLabel").textContent = t("language");
-  document.getElementById("bgColorLabel").textContent = t("bgColor");
-  document.getElementById("bgOpacityLabel").textContent = t("bgOpacity");
-  document.getElementById("bgImageLabel").textContent = t("bgImage");
-  document.getElementById("fontLabel").textContent = t("font");
-  document.getElementById("colorCustomLabel").textContent = t("textColors");
-  document.getElementById("clockColorLabel").textContent = t("clockColor");
-  document.getElementById("dateColorLabel").textContent = t("dateColor");
-  document.getElementById("messageColorLabel").textContent = t("messageColor");
-  document.getElementById("serviceColorLabel").textContent = t("serviceColor");
-  document.getElementById("timeFormatLabel").textContent = t("timeFormat");
+  document.documentElement.lang = currentLanguage;
+
+  // 설정 패널
+  setText("settingsTitle", "settings");
+  setText("langLabel", "language");
+  setText("autocompleteLabel", "autocomplete");
+  setText("shortcutsLabel", "shortcuts");
+  setText("shortcutsHint", "shortcutsHint");
+  setText("bgColorLabel", "bgColor");
+  setText("bgOpacityLabel", "bgOpacity");
+  setText("bgImageLabel", "bgImage");
+  setText("fontLabel", "font");
+  setText("colorCustomLabel", "textColors");
+  setText("clockColorLabel", "clockColor");
+  setText("dateColorLabel", "dateColor");
+  setText("messageColorLabel", "messageColor");
+  setText("serviceColorLabel", "serviceColor");
+  setText("timeFormatLabel", "timeFormat");
+  setText("syncLabel", "sync");
+  $("syncStatus").textContent = syncStorage ? t("syncOn") : t("syncOff");
+  acButtons.forEach(btn => { btn.textContent = t(btn.dataset.ac); });
+
   clearBgBtn.textContent = t("clearImage");
   clearBgBtn.setAttribute("aria-label", t("clearImage"));
+  shortcutNameInput.placeholder = t("shortcutNamePh");
+  shortcutUrlInput.placeholder = t("shortcutUrlPh");
+  shortcutAddBtn.textContent = t("addShortcut");
+  if (!resetArmed) resetBtn.textContent = t("resetSettings");
+
   settingsToggle.setAttribute("aria-label", t("openSettings"));
   settingsToggle.setAttribute("title", t("settings"));
   settingsClose.setAttribute("aria-label", t("closeSettings"));
+  originalHomeLink.setAttribute("aria-label", t("originalHome"));
+  originalHomeLink.setAttribute("title", t("originalHome"));
 
   // 검색 영역
-  document.documentElement.lang = currentLanguage;
   clearButton.setAttribute("aria-label", t("clearQuery"));
   queryInput.placeholder = t("placeholder");
-  searchLabel.textContent = t("searchLabel");
-  searchArea.setAttribute("aria-label", t("searchLabel"));
-  hintText.textContent = t("enterSearch");
-  bgOpacitySlider.title = bgOpacitySlider.disabled ? t("bgOpacityHint") : "";
-
-  // 서비스 링크 라벨 및 title 업데이트
-  const serviceLinks = document.querySelectorAll(".service-item");
-  const services = ["mail", "cafe", "blog", "mybox", "shopping", "news", "map", "webtoon"];
-  serviceLinks.forEach((link, i) => {
-    if (i < services.length) {
-      const name = link.querySelector(".service-name");
-      const serviceName = t(services[i]);
-      if (name) name.textContent = serviceName;
-      link.setAttribute("title", serviceName);
-    }
-  });
+  document.querySelector('label[for="query"]').textContent = t("searchLabel");
+  document.querySelector(".search-area").setAttribute("aria-label", t("searchLabel"));
+  suggestionsList.setAttribute("aria-label", t("suggestionsLabel"));
+  setText("hintSearch", "enterSearch");
+  setText("hintFocus", "focusSearch");
 }
 
 function setLanguage(lang) {
-  currentLanguage = lang;
-  localStorage.setItem("naver_minimal_lang", lang);
-
-  // 활성 버튼 표시
-  langButtons.forEach(btn => {
-    btn.classList.toggle("active", btn.dataset.lang === lang);
-  });
-
-  // UI 텍스트 업데이트
-  updateUITexts();
-
-  // 날짜 및 응원문구 업데이트
-  updateDateTime();
-
-  // 오늘의 응원문구를 새 언어로 다시 표시
-  updateDailyMessage();
-
-  // 날씨 문구도 새 언어로 다시 표시
-  renderCachedWeather();
+  setSetting("lang", lang);
+  applyAllSettings();
 }
 
 langButtons.forEach(btn => {
@@ -491,138 +750,61 @@ langButtons.forEach(btn => {
    폰트 및 색상 커스텀
    ========================================================= */
 
-function loadFontAndColorSettings() {
-  const clockFont = localStorage.getItem("naver_minimal_clock_font") || "inter";
-  const clockColor = localStorage.getItem("naver_minimal_clock_color") || "#f2f3f5";
-  const dateColor = localStorage.getItem("naver_minimal_date_color") || "#858994";
-  const messageColor = localStorage.getItem("naver_minimal_message_color") || "#03c75a";
-  const serviceColor = localStorage.getItem("naver_minimal_service_color") || "#a2a6b0";
-  const timeFormat = localStorage.getItem("naver_minimal_time_format") || "24h";
+function applyFontAndColors() {
+  const clockFont = getSetting("clockFont");
+  fontButtons.forEach(btn => btn.classList.toggle("active", btn.dataset.font === clockFont));
+  clockElement.style.fontFamily = fontMap[clockFont] || fontMap.inter;
 
-  // 폰트 버튼 활성화
-  fontButtons.forEach(btn => {
-    btn.classList.toggle("active", btn.dataset.font === clockFont);
-  });
-
-  // 시간 형식 버튼 활성화
-  formatButtons.forEach(btn => {
-    btn.classList.toggle("active", btn.dataset.format === timeFormat);
-  });
-
-  // 색상 입력값 설정
-  clockColorInput.value = clockColor;
-  dateColorInput.value = dateColor;
-  messageColorInput.value = messageColor;
-  serviceColorInput.value = serviceColor;
-
-  // 적용
-  applyFontAndColors(clockFont, clockColor, dateColor, messageColor, serviceColor);
-}
-
-function applyFontAndColors(clockFont, clockColor, dateColor, messageColor, serviceColor) {
-  // 폰트 적용
-  const fontFamily = fontMap[clockFont] || fontMap.inter;
-  clockElement.style.fontFamily = fontFamily;
-
-  // 색상 적용
-  clockElement.style.color = clockColor;
-  dateElement.style.color = dateColor;
-  dailyMessageElement.style.color = messageColor;
-
-  const serviceItems = document.querySelectorAll(".service-name");
-  serviceItems.forEach(item => {
-    item.style.color = serviceColor;
-  });
-}
-
-function setFont(font) {
-  localStorage.setItem("naver_minimal_clock_font", font);
-  fontButtons.forEach(btn => {
-    btn.classList.toggle("active", btn.dataset.font === font);
-  });
-
-  const clockColor = localStorage.getItem("naver_minimal_clock_color") || "#f2f3f5";
-  const dateColor = localStorage.getItem("naver_minimal_date_color") || "#858994";
-  const messageColor = localStorage.getItem("naver_minimal_message_color") || "#03c75a";
-  const serviceColor = localStorage.getItem("naver_minimal_service_color") || "#a2a6b0";
-
-  applyFontAndColors(font, clockColor, dateColor, messageColor, serviceColor);
+  for (const [name, input] of Object.entries(COLOR_INPUTS)) {
+    input.value = getSetting(name);
+  }
+  clockElement.style.color = getSetting("clockColor");
+  dateElement.style.color = getSetting("dateColor");
+  dailyMessageElement.style.color = getSetting("messageColor");
+  const serviceColor = getSetting("serviceColor");
+  document.querySelectorAll(".service-name").forEach(item => { item.style.color = serviceColor; });
 }
 
 fontButtons.forEach(btn => {
-  btn.addEventListener("click", () => setFont(btn.dataset.font));
+  btn.addEventListener("click", () => {
+    setSetting("clockFont", btn.dataset.font);
+    applyFontAndColors();
+  });
 });
 
-function setTimeFormat(format) {
-  localStorage.setItem("naver_minimal_time_format", format);
-  formatButtons.forEach(btn => {
-    btn.classList.toggle("active", btn.dataset.format === format);
+for (const [name, input] of Object.entries(COLOR_INPUTS)) {
+  input.addEventListener("input", () => {
+    setSetting(name, input.value);
+    applyFontAndColors();
   });
+}
+
+function applyTimeFormat() {
+  const format = getSetting("timeFormat");
+  formatButtons.forEach(btn => btn.classList.toggle("active", btn.dataset.format === format));
   updateDateTime();
 }
 
 formatButtons.forEach(btn => {
-  btn.addEventListener("click", () => setTimeFormat(btn.dataset.format));
-});
-
-clockColorInput.addEventListener("change", (e) => {
-  const color = e.target.value;
-  localStorage.setItem("naver_minimal_clock_color", color);
-  const clockFont = localStorage.getItem("naver_minimal_clock_font") || "inter";
-  const dateColor = localStorage.getItem("naver_minimal_date_color") || "#858994";
-  const messageColor = localStorage.getItem("naver_minimal_message_color") || "#03c75a";
-  const serviceColor = localStorage.getItem("naver_minimal_service_color") || "#a2a6b0";
-  applyFontAndColors(clockFont, color, dateColor, messageColor, serviceColor);
-});
-
-dateColorInput.addEventListener("change", (e) => {
-  const color = e.target.value;
-  localStorage.setItem("naver_minimal_date_color", color);
-  const clockFont = localStorage.getItem("naver_minimal_clock_font") || "inter";
-  const clockColor = localStorage.getItem("naver_minimal_clock_color") || "#f2f3f5";
-  const messageColor = localStorage.getItem("naver_minimal_message_color") || "#03c75a";
-  const serviceColor = localStorage.getItem("naver_minimal_service_color") || "#a2a6b0";
-  applyFontAndColors(clockFont, clockColor, color, messageColor, serviceColor);
-});
-
-messageColorInput.addEventListener("change", (e) => {
-  const color = e.target.value;
-  localStorage.setItem("naver_minimal_message_color", color);
-  const clockFont = localStorage.getItem("naver_minimal_clock_font") || "inter";
-  const clockColor = localStorage.getItem("naver_minimal_clock_color") || "#f2f3f5";
-  const dateColor = localStorage.getItem("naver_minimal_date_color") || "#858994";
-  const serviceColor = localStorage.getItem("naver_minimal_service_color") || "#a2a6b0";
-  applyFontAndColors(clockFont, clockColor, dateColor, color, serviceColor);
-});
-
-serviceColorInput.addEventListener("change", (e) => {
-  const color = e.target.value;
-  localStorage.setItem("naver_minimal_service_color", color);
-  const clockFont = localStorage.getItem("naver_minimal_clock_font") || "inter";
-  const clockColor = localStorage.getItem("naver_minimal_clock_color") || "#f2f3f5";
-  const dateColor = localStorage.getItem("naver_minimal_date_color") || "#858994";
-  const messageColor = localStorage.getItem("naver_minimal_message_color") || "#03c75a";
-  applyFontAndColors(clockFont, clockColor, dateColor, messageColor, color);
+  btn.addEventListener("click", () => {
+    setSetting("timeFormat", btn.dataset.format);
+    applyTimeFormat();
+  });
 });
 
 /* =========================================================
    배경화면 커스텀
    ========================================================= */
 
-const BG_IMAGE_KEY = "naver_minimal_bg_image";
-const bgImageStatus = document.getElementById("bgImageStatus");
-const opacityControl = document.querySelector(".opacity-control");
-
 function loadBackgroundSettings() {
-  const bgColor = localStorage.getItem("naver_minimal_bg_color") || "#101114";
-  const bgOpacity = localStorage.getItem("naver_minimal_bg_opacity") || "100";
-  const bgImageBase64 = localStorage.getItem(BG_IMAGE_KEY);
+  const bgColor = getSetting("bgColor");
+  const bgOpacity = getSetting("bgOpacity");
 
   bgColorInput.value = bgColor;
   bgOpacitySlider.value = bgOpacity;
   opacityValue.textContent = `${bgOpacity}%`;
 
-  applyBackgroundSettings(bgColor, bgOpacity, bgImageBase64);
+  applyBackgroundSettings(bgColor, bgOpacity, localStorage.getItem(BG_IMAGE_KEY));
 }
 
 function hexToRgb(hex) {
@@ -641,7 +823,7 @@ function applyBackgroundSettings(bgColor, bgOpacity, bgImageBase64) {
     bodyElement.style.backgroundSize = "cover";
     bodyElement.style.backgroundPosition = "center";
     bodyElement.style.backgroundAttachment = "fixed";
-    // 이미지 위에 "선택한 배경색"을 덮어서 투명도를 표현 (예전엔 검정색 고정이었음)
+    // 이미지 위에 선택한 배경색을 덮어서 투명도를 표현
     const { r, g, b } = hexToRgb(bgColor);
     document.documentElement.style.setProperty("--bg-overlay", `rgba(${r}, ${g}, ${b}, ${1 - opacity})`);
   } else {
@@ -656,22 +838,15 @@ function applyBackgroundSettings(bgColor, bgOpacity, bgImageBase64) {
   bgOpacitySlider.title = disabled ? t("bgOpacityHint") : "";
 }
 
-function showBgImageStatus(message) {
-  if (!bgImageStatus) return;
-  bgImageStatus.textContent = message || "";
-  bgImageStatus.hidden = !message;
-}
-
-bgColorInput.addEventListener("change", (e) => {
-  const color = e.target.value;
-  localStorage.setItem("naver_minimal_bg_color", color);
-  applyBackgroundSettings(color, bgOpacitySlider.value, localStorage.getItem(BG_IMAGE_KEY));
+bgColorInput.addEventListener("input", (e) => {
+  setSetting("bgColor", e.target.value);
+  applyBackgroundSettings(e.target.value, bgOpacitySlider.value, localStorage.getItem(BG_IMAGE_KEY));
 });
 
 bgOpacitySlider.addEventListener("input", (e) => {
   const opacity = e.target.value;
   opacityValue.textContent = `${opacity}%`;
-  localStorage.setItem("naver_minimal_bg_opacity", opacity);
+  setSetting("bgOpacity", opacity);
   applyBackgroundSettings(bgColorInput.value, opacity, localStorage.getItem(BG_IMAGE_KEY));
 });
 
@@ -722,14 +897,14 @@ async function compressImage(file) {
 bgImageInput.addEventListener("change", async (e) => {
   const file = e.target.files[0];
   if (!file) return;
-  showBgImageStatus("");
+  setStatus(bgImageStatus, "");
 
   let imageData;
   try {
     imageData = await compressImage(file);
   } catch (error) {
     console.warn("배경 이미지 처리 실패:", error);
-    showBgImageStatus(t("imageLoadFailed"));
+    setStatus(bgImageStatus, t("imageLoadFailed"));
     bgImageInput.value = "";
     return;
   }
@@ -739,7 +914,7 @@ bgImageInput.addEventListener("change", async (e) => {
   } catch (error) {
     // QuotaExceededError 등: 저장 실패를 사용자에게 알려줌
     console.warn("배경 이미지 저장 실패:", error);
-    showBgImageStatus(t("imageSaveFailed"));
+    setStatus(bgImageStatus, t("imageSaveFailed"));
     bgImageInput.value = "";
     return;
   }
@@ -750,51 +925,555 @@ bgImageInput.addEventListener("change", async (e) => {
 clearBgBtn.addEventListener("click", () => {
   localStorage.removeItem(BG_IMAGE_KEY);
   bgImageInput.value = "";
-  showBgImageStatus("");
+  setStatus(bgImageStatus, "");
   applyBackgroundSettings(bgColorInput.value, bgOpacitySlider.value, null);
+});
+
+/* =========================================================
+   바로가기 (표시/숨김, 순서 변경, 직접 추가)
+   ========================================================= */
+
+const SVG = inner => `<svg viewBox="0 0 24 24" aria-hidden="true">${inner}</svg>`;
+
+// visible: 처음 설치했을 때 보이는지 여부. 새 기본 바로가기를 추가하면 기존 사용자에게는 숨김으로 붙음
+const BUILTIN_SHORTCUTS = {
+  mail: { url: "https://mail.naver.com", visible: true, icon: SVG('<rect x="3" y="5" width="18" height="14" rx="3"></rect><path d="m3 7 9 6 9-6"></path>') },
+  cafe: { url: "https://cafe.naver.com", visible: true, icon: SVG('<path d="M17 8h1a4 4 0 0 1 0 8h-1"></path><path d="M3 8h14v7a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"></path><line x1="6" y1="2" x2="6" y2="4"></line><line x1="10" y1="2" x2="10" y2="4"></line><line x1="14" y1="2" x2="14" y2="4"></line>') },
+  blog: { url: "https://blog.naver.com", visible: true, icon: SVG('<path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"></path><path d="M6 6h10"></path><path d="M6 10h10"></path><path d="M6 14h6"></path>') },
+  mybox: { url: "https://mybox.naver.com", visible: true, icon: SVG('<path d="M4 14.9A7 7 0 1 1 15.7 8h1.8a4.5 4.5 0 0 1 2.5 8.2"></path><path d="m8 17 4 4 4-4"></path><path d="M12 12v9"></path>') },
+  shopping: { url: "https://shopping.naver.com", visible: true, icon: SVG('<path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path>') },
+  news: { url: "https://news.naver.com", visible: true, icon: SVG('<path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Z"></path><path d="M18 14h-8"></path><path d="M15 18h-5"></path><path d="M10 6h8v4h-8V6Z"></path>') },
+  map: { url: "https://map.naver.com", visible: true, icon: SVG('<polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"></polygon><line x1="9" y1="3" x2="9" y2="18"></line><line x1="15" y1="6" x2="15" y2="21"></line>') },
+  webtoon: { url: "https://comic.naver.com", visible: true, icon: SVG('<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path><circle cx="9" cy="10" r="1.2" fill="currentColor"></circle><circle cx="15" cy="10" r="1.2" fill="currentColor"></circle><path d="M9.5 13.5a3.5 3.5 0 0 0 5 0"></path>') },
+  finance: { url: "https://finance.naver.com", visible: false, icon: SVG('<path d="M3 3v18h18"></path><path d="m7 15 4-4 3 3 5-6"></path>') },
+  papago: { url: "https://papago.naver.com", visible: false, icon: SVG('<path d="m5 8 6 6"></path><path d="m4 14 6-6 2-3"></path><path d="M2 5h12"></path><path d="M7 2h1"></path><path d="m22 22-5-10-5 10"></path><path d="M14 18h6"></path>') },
+  calendar: { url: "https://calendar.naver.com", visible: false, icon: SVG('<rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path>') },
+  sports: { url: "https://sports.news.naver.com", visible: false, icon: SVG('<circle cx="12" cy="12" r="9"></circle><path d="m12 7 4 3-1.5 4.5h-5L8 10Z"></path><path d="M12 3v4M20.5 9.5 16 10M17 19.5l-2.5-5M7 19.5l2.5-5M3.5 9.5 8 10"></path>') }
+};
+const BUILTIN_ORDER = Object.keys(BUILTIN_SHORTCUTS);
+const MAX_CUSTOM_SHORTCUTS = 12;
+const MAX_SHORTCUT_NAME = 20;
+
+// http/https 주소만 허용 (javascript: 등은 거부). 스킴이 없으면 https://를 붙임
+function normalizeUrl(raw) {
+  if (typeof raw !== "string") return null;
+  let value = raw.trim();
+  if (!value) return null;
+  if (!/^[a-z][a-z0-9+.-]*:\/\//i.test(value)) value = `https://${value}`;
+  try {
+    const url = new URL(value);
+    if ((url.protocol !== "http:" && url.protocol !== "https:") || !url.hostname) return null;
+    return url.href;
+  } catch (e) {
+    return null;
+  }
+}
+
+function defaultShortcuts() {
+  return BUILTIN_ORDER.map(id => ({ id, hidden: !BUILTIN_SHORTCUTS[id].visible }));
+}
+
+function loadShortcuts() {
+  let list = null;
+  try {
+    list = JSON.parse(getSetting("shortcuts") || "null");
+  } catch (e) {
+    list = null;
+  }
+  if (!Array.isArray(list)) return defaultShortcuts();
+
+  // 저장값 검증: 중복/잘못된 항목 제거, 빠진 기본 바로가기는 숨김으로 뒤에 추가
+  const seen = new Set();
+  const result = [];
+  for (const item of list) {
+    if (!item || typeof item.id !== "string" || seen.has(item.id)) continue;
+    if (BUILTIN_SHORTCUTS[item.id]) {
+      result.push({ id: item.id, hidden: !!item.hidden });
+    } else if (item.custom) {
+      const url = normalizeUrl(item.url);
+      const name = typeof item.name === "string" ? item.name.trim().slice(0, MAX_SHORTCUT_NAME) : "";
+      if (!url || !name) continue;
+      result.push({ id: item.id, custom: true, name, url, hidden: !!item.hidden });
+    } else {
+      continue;
+    }
+    seen.add(item.id);
+  }
+  for (const id of BUILTIN_ORDER) {
+    if (!seen.has(id)) result.push({ id, hidden: true });
+  }
+  return result;
+}
+
+function saveShortcuts(list) {
+  setSetting("shortcuts", JSON.stringify(list));
+  renderShortcuts();
+  renderShortcutEditor();
+}
+
+function shortcutName(item) {
+  return item.custom ? item.name : t(item.id);
+}
+
+function renderShortcuts() {
+  const serviceColor = getSetting("serviceColor");
+  const fragment = document.createDocumentFragment();
+
+  for (const item of loadShortcuts()) {
+    if (item.hidden) continue;
+    const name = shortcutName(item);
+    const link = document.createElement("a");
+    link.className = "service-item";
+    link.href = item.custom ? item.url : BUILTIN_SHORTCUTS[item.id].url;
+    link.title = name;
+
+    const icon = document.createElement("div");
+    icon.className = "service-icon";
+    if (item.custom) {
+      const letter = document.createElement("span");
+      letter.className = "service-letter";
+      letter.setAttribute("aria-hidden", "true");
+      letter.textContent = (Array.from(name)[0] || "?").toUpperCase();
+      icon.appendChild(letter);
+    } else {
+      icon.innerHTML = BUILTIN_SHORTCUTS[item.id].icon; // 코드에 고정된 SVG만 사용
+    }
+
+    const label = document.createElement("span");
+    label.className = "service-name";
+    label.textContent = name;
+    label.style.color = serviceColor;
+
+    link.append(icon, label);
+    fragment.appendChild(link);
+  }
+  servicesNav.replaceChildren(fragment);
+}
+
+function makeIconButton(text, label, action, index, extraClass = "") {
+  const btn = document.createElement("button");
+  btn.type = "button";
+  btn.className = `icon-btn ${extraClass}`.trim();
+  btn.textContent = text;
+  btn.title = label;
+  btn.setAttribute("aria-label", label);
+  btn.dataset.action = action;
+  btn.dataset.index = String(index);
+  return btn;
+}
+
+function renderShortcutEditor() {
+  const list = loadShortcuts();
+  const fragment = document.createDocumentFragment();
+
+  list.forEach((item, index) => {
+    const name = shortcutName(item);
+    const row = document.createElement("li");
+    row.className = "shortcut-row";
+    row.classList.toggle("is-hidden", item.hidden);
+
+    const checkbox = document.createElement("input");
+    checkbox.type = "checkbox";
+    checkbox.checked = !item.hidden;
+    checkbox.setAttribute("aria-label", name);
+    checkbox.dataset.action = "toggle";
+    checkbox.dataset.index = String(index);
+
+    const text = document.createElement("span");
+    text.className = "shortcut-row-name";
+    text.textContent = name;
+    if (item.custom) text.title = item.url;
+
+    const up = makeIconButton("↑", `${name} ${t("moveUp")}`, "up", index);
+    up.disabled = index === 0;
+    const down = makeIconButton("↓", `${name} ${t("moveDown")}`, "down", index);
+    down.disabled = index === list.length - 1;
+
+    row.append(checkbox, text, up, down);
+    if (item.custom) row.append(makeIconButton("✕", `${name} ${t("removeShortcut")}`, "remove", index, "danger"));
+    fragment.appendChild(row);
+  });
+
+  shortcutList.replaceChildren(fragment);
+  const customCount = list.filter(item => item.custom).length;
+  shortcutAddBtn.disabled = customCount >= MAX_CUSTOM_SHORTCUTS;
+}
+
+function focusEditorControl(action, index) {
+  const target = shortcutList.querySelector(`[data-action="${action}"][data-index="${index}"]`);
+  if (target && !target.disabled) target.focus();
+}
+
+shortcutList.addEventListener("change", (e) => {
+  const target = e.target;
+  if (target.dataset.action !== "toggle") return;
+  const index = Number(target.dataset.index);
+  const list = loadShortcuts();
+  if (!list[index]) return;
+  list[index].hidden = !target.checked;
+  saveShortcuts(list);
+  focusEditorControl("toggle", index);
+});
+
+shortcutList.addEventListener("click", (e) => {
+  const button = e.target.closest("button[data-action]");
+  if (!button) return;
+  const index = Number(button.dataset.index);
+  const list = loadShortcuts();
+  if (!list[index]) return;
+
+  if (button.dataset.action === "up" && index > 0) {
+    [list[index - 1], list[index]] = [list[index], list[index - 1]];
+    saveShortcuts(list);
+    focusEditorControl(index - 1 === 0 ? "down" : "up", index - 1);
+  } else if (button.dataset.action === "down" && index < list.length - 1) {
+    [list[index + 1], list[index]] = [list[index], list[index + 1]];
+    saveShortcuts(list);
+    focusEditorControl(index + 1 === list.length - 1 ? "up" : "down", index + 1);
+  } else if (button.dataset.action === "remove" && list[index].custom) {
+    list.splice(index, 1);
+    saveShortcuts(list);
+    shortcutNameInput.focus();
+  }
+});
+
+shortcutAddForm.addEventListener("submit", (e) => {
+  e.preventDefault();
+  const name = shortcutNameInput.value.trim().slice(0, MAX_SHORTCUT_NAME);
+  const url = normalizeUrl(shortcutUrlInput.value);
+  const list = loadShortcuts();
+
+  if (!name) {
+    setStatus(shortcutStatus, t("nameRequired"));
+    shortcutNameInput.focus();
+    return;
+  }
+  if (!url) {
+    setStatus(shortcutStatus, t("invalidUrl"));
+    shortcutUrlInput.focus();
+    return;
+  }
+  if (list.filter(item => item.custom).length >= MAX_CUSTOM_SHORTCUTS) {
+    setStatus(shortcutStatus, t("shortcutLimit"));
+    return;
+  }
+
+  list.push({ id: `custom-${Date.now().toString(36)}`, custom: true, name, url, hidden: false });
+  saveShortcuts(list);
+  shortcutNameInput.value = "";
+  shortcutUrlInput.value = "";
+  setStatus(shortcutStatus, "");
+  shortcutNameInput.focus();
 });
 
 /* =========================================================
    설정 패널 토글
    ========================================================= */
 
+function closeSettings() {
+  settingsPanel.classList.remove("active");
+}
+
 settingsToggle.addEventListener("click", () => {
   settingsPanel.classList.add("active");
 });
 
-settingsClose.addEventListener("click", () => {
-  settingsPanel.classList.remove("active");
-});
+settingsClose.addEventListener("click", closeSettings);
 
 // 패널 외부 클릭 시 닫기
+// e.target 대신 composedPath를 쓰는 이유: 바로가기 ↑↓ 클릭 시 목록이 다시 그려져서
+// 클릭한 버튼이 DOM에서 빠지면 contains()가 false가 되어 패널이 닫혀버림
 document.addEventListener("click", (e) => {
-  if (!settingsPanel.contains(e.target) && !settingsToggle.contains(e.target)) {
-    settingsPanel.classList.remove("active");
+  const path = e.composedPath();
+  if (!path.includes(settingsPanel) && !path.includes(settingsToggle)) {
+    closeSettings();
   }
 });
 
 /* =========================================================
-   검색 폼
+   설정 초기화 (두 번 눌러야 실행)
+   ========================================================= */
+
+let resetArmed = false;
+let resetTimer = null;
+
+function disarmReset() {
+  resetArmed = false;
+  clearTimeout(resetTimer);
+  resetBtn.classList.remove("armed");
+  resetBtn.textContent = t("resetSettings");
+}
+
+resetBtn.addEventListener("click", () => {
+  if (!resetArmed) {
+    resetArmed = true;
+    resetBtn.classList.add("armed");
+    resetBtn.textContent = t("resetConfirm");
+    setStatus(resetStatus, "");
+    resetTimer = setTimeout(disarmReset, 4000);
+    return;
+  }
+
+  disarmReset();
+  writeSnapshot({});
+  localStorage.removeItem(BG_IMAGE_KEY);
+  bgImageInput.value = "";
+  setStatus(bgImageStatus, "");
+  setStatus(shortcutStatus, "");
+  applyAllSettings();
+  // 동기화된 다른 PC도 기본값으로 맞추도록 빈 설정을 올림
+  pushSettingsNow();
+  setStatus(resetStatus, t("resetDone"), true);
+});
+
+/* =========================================================
+   검색 폼 + 자동완성
    ========================================================= */
 
 function updateClearButton() {
   clearButton.hidden = queryInput.value.length === 0;
 }
 
-queryInput.addEventListener("input", updateClearButton);
 clearButton.addEventListener("click", () => {
   queryInput.value = "";
   updateClearButton();
+  closeSuggestions();
   queryInput.focus();
 });
 
-document.getElementById("searchForm").addEventListener("submit", event => {
+searchForm.addEventListener("submit", event => {
+  closeSuggestions();
   if (!queryInput.value.trim()) {
     event.preventDefault();
     queryInput.focus();
   } else {
     queryInput.value = queryInput.value.trim();
   }
+});
+
+const AC_ENDPOINT = "https://ac.search.naver.com/nx/ac";
+const AC_DEBOUNCE = 120;
+const AC_MAX_ITEMS = 8;
+const acCache = new Map();
+
+let acTimer = null;
+let acController = null;
+let acItems = [];
+let acActive = -1;
+let acTypedQuery = "";
+
+function isAutocompleteOn() {
+  return getSetting("autocomplete") !== "off";
+}
+
+function buildAcUrl(query) {
+  const params = new URLSearchParams({
+    q: query, con: "1", frm: "nv", ans: "2", r_format: "json", r_enc: "UTF-8",
+    r_unicode: "0", t_koreng: "1", run: "2", rev: "4", q_enc: "UTF-8", st: "100"
+  });
+  return `${AC_ENDPOINT}?${params}`;
+}
+
+// 응답 형식이 조금 바뀌어도 동작하도록 방어적으로 파싱
+// 예상 형식: { items: [ [ ["검색어", ...], ["검색어2", ...] ], ... ] }
+function parseSuggestions(json) {
+  const groups = Array.isArray(json?.items) ? json.items : [];
+  const result = [];
+  const seen = new Set();
+  for (const group of groups) {
+    if (!Array.isArray(group)) continue;
+    for (const entry of group) {
+      let word = null;
+      if (typeof entry === "string") word = entry;
+      else if (Array.isArray(entry) && typeof entry[0] === "string") word = entry[0];
+      else if (entry && typeof entry.keyword === "string") word = entry.keyword;
+      word = word && word.trim();
+      if (!word || seen.has(word)) continue;
+      seen.add(word);
+      result.push(word);
+      if (result.length >= AC_MAX_ITEMS) return result;
+    }
+  }
+  return result;
+}
+
+async function fetchSuggestions(query) {
+  if (acCache.has(query)) return acCache.get(query);
+  if (acController) acController.abort();
+  acController = new AbortController();
+  const res = await fetch(buildAcUrl(query), { signal: acController.signal, credentials: "omit" });
+  if (!res.ok) throw new Error(`autocomplete ${res.status}`);
+  const items = parseSuggestions(await res.json());
+  acCache.set(query, items);
+  if (acCache.size > 50) acCache.delete(acCache.keys().next().value);
+  return items;
+}
+
+function closeSuggestions() {
+  clearTimeout(acTimer);
+  if (acController) acController.abort();
+  acItems = [];
+  acActive = -1;
+  suggestionsList.replaceChildren();
+  suggestionsList.hidden = true;
+  queryInput.setAttribute("aria-expanded", "false");
+  queryInput.removeAttribute("aria-activedescendant");
+}
+
+function renderSuggestions(items, query) {
+  acItems = items;
+  acActive = -1;
+  queryInput.removeAttribute("aria-activedescendant");
+  if (!items.length) {
+    closeSuggestions();
+    return;
+  }
+
+  const fragment = document.createDocumentFragment();
+  const lowerQuery = query.toLowerCase();
+  items.forEach((word, index) => {
+    const li = document.createElement("li");
+    li.className = "suggestion";
+    li.id = `suggestion-${index}`;
+    li.setAttribute("role", "option");
+    li.setAttribute("aria-selected", "false");
+    li.dataset.index = String(index);
+    // 입력한 부분은 굵게 표시 (textContent만 사용해서 XSS 방지)
+    if (word.toLowerCase().startsWith(lowerQuery)) {
+      const strong = document.createElement("strong");
+      strong.textContent = word.slice(0, query.length);
+      li.append(strong, document.createTextNode(word.slice(query.length)));
+    } else {
+      li.textContent = word;
+    }
+    fragment.appendChild(li);
+  });
+  suggestionsList.replaceChildren(fragment);
+  suggestionsList.hidden = false;
+  queryInput.setAttribute("aria-expanded", "true");
+}
+
+function setActiveSuggestion(index) {
+  acActive = index;
+  suggestionsList.querySelectorAll(".suggestion").forEach((li, i) => {
+    const active = i === index;
+    li.classList.toggle("active", active);
+    li.setAttribute("aria-selected", String(active));
+  });
+  if (index >= 0) {
+    queryInput.value = acItems[index];
+    queryInput.setAttribute("aria-activedescendant", `suggestion-${index}`);
+  } else {
+    queryInput.value = acTypedQuery;
+    queryInput.removeAttribute("aria-activedescendant");
+  }
+  updateClearButton();
+}
+
+function requestSuggestions() {
+  clearTimeout(acTimer);
+  const query = queryInput.value.trim();
+  acTypedQuery = queryInput.value;
+  if (!query || !isAutocompleteOn()) {
+    closeSuggestions();
+    return;
+  }
+  acTimer = setTimeout(async () => {
+    try {
+      const items = await fetchSuggestions(query);
+      // 응답이 오는 사이에 입력이 바뀌었으면 무시
+      if (queryInput.value.trim() !== query || document.activeElement !== queryInput) return;
+      renderSuggestions(items, query);
+    } catch (error) {
+      if (error.name !== "AbortError") console.warn("자동완성을 불러오지 못했습니다:", error);
+    }
+  }, AC_DEBOUNCE);
+}
+
+queryInput.addEventListener("input", () => {
+  updateClearButton();
+  requestSuggestions();
+});
+
+queryInput.addEventListener("keydown", (e) => {
+  if (e.isComposing || e.keyCode === 229) return; // 한글 조합 중에는 무시
+
+  const open = !suggestionsList.hidden && acItems.length > 0;
+  if (e.key === "ArrowDown" && open) {
+    e.preventDefault();
+    setActiveSuggestion(acActive + 1 >= acItems.length ? -1 : acActive + 1);
+  } else if (e.key === "ArrowUp" && open) {
+    e.preventDefault();
+    setActiveSuggestion(acActive - 1 < -1 ? acItems.length - 1 : acActive - 1);
+  } else if (e.key === "Escape") {
+    e.preventDefault();
+    if (open) {
+      if (acActive >= 0) setActiveSuggestion(-1);
+      closeSuggestions();
+    } else if (queryInput.value) {
+      queryInput.value = "";
+      updateClearButton();
+    } else {
+      queryInput.blur();
+    }
+  }
+});
+
+// mousedown에서 처리해야 input의 blur보다 먼저 실행됨
+suggestionsList.addEventListener("mousedown", (e) => {
+  const li = e.target.closest(".suggestion");
+  if (!li) return;
+  e.preventDefault();
+  queryInput.value = acItems[Number(li.dataset.index)] || queryInput.value;
+  searchForm.requestSubmit();
+});
+
+suggestionsList.addEventListener("mousemove", (e) => {
+  const li = e.target.closest(".suggestion");
+  if (!li) return;
+  const index = Number(li.dataset.index);
+  if (index === acActive) return;
+  suggestionsList.querySelectorAll(".suggestion").forEach((item, i) => item.classList.toggle("active", i === index));
+});
+
+suggestionsList.addEventListener("mouseleave", () => {
+  suggestionsList.querySelectorAll(".suggestion").forEach((item, i) => item.classList.toggle("active", i === acActive));
+});
+
+queryInput.addEventListener("blur", () => setTimeout(closeSuggestions, 0));
+queryInput.addEventListener("focus", () => { if (queryInput.value.trim()) requestSuggestions(); });
+
+function applyAutocompleteSetting() {
+  const value = isAutocompleteOn() ? "on" : "off";
+  acButtons.forEach(btn => btn.classList.toggle("active", btn.dataset.ac === value));
+  if (value === "off") closeSuggestions();
+}
+
+acButtons.forEach(btn => {
+  btn.addEventListener("click", () => {
+    setSetting("autocomplete", btn.dataset.ac);
+    applyAutocompleteSetting();
+  });
+});
+
+/* =========================================================
+   키보드 단축키: "/" 검색창 이동, Esc 설정 닫기
+   ========================================================= */
+
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && settingsPanel.classList.contains("active")) {
+    closeSettings();
+    settingsToggle.focus();
+    return;
+  }
+  if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey || e.isComposing) return;
+  const el = document.activeElement;
+  const typing = el && (el.tagName === "INPUT" || el.tagName === "TEXTAREA" || el.tagName === "SELECT" || el.isContentEditable);
+  if (typing) return;
+  e.preventDefault();
+  closeSettings();
+  queryInput.focus();
+  queryInput.select();
 });
 
 /* =========================================================
@@ -978,33 +1657,33 @@ function initWeather() {
    초기화 및 시작
    ========================================================= */
 
-function init() {
-  // 언어 초기화 및 활성 버튼 표시
-  langButtons.forEach(btn => {
-    btn.classList.toggle("active", btn.dataset.lang === currentLanguage);
-  });
+// 저장된 설정 전체를 화면에 반영 (처음 로드, 언어 변경, 동기화 수신, 초기화 때 사용)
+function applyAllSettings() {
+  const lang = getSetting("lang");
+  currentLanguage = i18n[lang] ? lang : "ko";
+  langButtons.forEach(btn => btn.classList.toggle("active", btn.dataset.lang === currentLanguage));
 
-  // 저장된 언어로 UI 텍스트 업데이트
   updateUITexts();
-
-  // 배경 설정 로드
+  renderShortcuts();
+  renderShortcutEditor();
   loadBackgroundSettings();
-
-  // 폰트 및 색상 설정 로드
-  loadFontAndColorSettings();
-
-  // 시간, 날짜, 응원문구 업데이트
-  updateDateTime();
-  setInterval(updateDateTime, 1000);
+  applyFontAndColors();
+  applyTimeFormat();
+  applyAutocompleteSetting();
   updateDailyMessage();
+  renderCachedWeather();
+}
 
-  // 검색 폼 초기화
+function init() {
+  applyAllSettings();
   updateClearButton();
+  setInterval(updateDateTime, 1000);
 
-  // 날씨 초기화
   initWeather();
   // 캐시 만료 여부를 5분마다 확인 → 25분 캐시가 끝나면 늦어도 5분 안에 갱신
   setInterval(initWeather, WEATHER_CHECK_INTERVAL);
+
+  initSync();
 }
 
 init();

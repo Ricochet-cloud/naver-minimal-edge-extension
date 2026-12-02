@@ -815,3 +815,236 @@ kbd {
     transition-duration: .01ms !important;
   }
 }
+
+/* =========================================================
+   검색어 자동완성
+   ========================================================= */
+.search-form {
+  position: relative;
+}
+
+.suggestions {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  right: 0;
+  z-index: 50;
+  margin: 0;
+  padding: 8px;
+  list-style: none;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+  text-align: left;
+}
+
+.suggestions[hidden] {
+  display: none;
+}
+
+.suggestion {
+  padding: 10px 14px;
+  border-radius: 12px;
+  color: var(--muted);
+  font-size: 15px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+
+.suggestion strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.suggestion.active {
+  background: var(--surface-hover);
+  color: var(--text);
+}
+
+/* =========================================================
+   우측 상단 버튼 (원래 홈 + 설정)
+   ========================================================= */
+.settings-controls {
+  display: flex;
+  gap: 8px;
+}
+
+.control-btn {
+  text-decoration: none;
+}
+
+.control-btn svg.stroke-icon {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* 직접 추가한 바로가기 아이콘(첫 글자) */
+.service-letter {
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+/* =========================================================
+   설정 패널: 바로가기 편집 / 동기화 / 초기화
+   ========================================================= */
+.settings-hint {
+  margin: 0 0 12px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.settings-status {
+  margin: 8px 0 0;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #ff6b6b;
+}
+
+.settings-status.ok {
+  color: var(--accent);
+}
+
+.settings-status[hidden] {
+  display: none;
+}
+
+.shortcut-list {
+  display: grid;
+  gap: 6px;
+  margin: 0 0 12px;
+  padding: 0;
+  list-style: none;
+}
+
+.shortcut-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 6px 6px 10px;
+  background: var(--surface-hover);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.shortcut-row input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  margin: 0 4px 0 0;
+  flex: 0 0 auto;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.shortcut-row-name {
+  flex: 1;
+  min-width: 0;
+  font-size: 13px;
+  color: var(--text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.shortcut-row.is-hidden .shortcut-row-name {
+  color: var(--muted);
+}
+
+.icon-btn {
+  width: 26px;
+  height: 26px;
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  color: var(--muted);
+  font-size: 13px;
+  cursor: pointer;
+  transition: color .2s, border-color .2s;
+}
+
+.icon-btn:hover:not(:disabled),
+.icon-btn:focus-visible {
+  color: var(--text);
+  border-color: var(--border);
+}
+
+.icon-btn.danger:hover {
+  color: #ff6b6b;
+}
+
+.icon-btn:disabled {
+  opacity: .3;
+  cursor: default;
+}
+
+.shortcut-add {
+  display: grid;
+  gap: 6px;
+}
+
+.settings-text-input {
+  height: 36px;
+  padding: 0 10px;
+  background: var(--surface-hover);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 13px;
+  color: var(--text);
+}
+
+.settings-text-input:focus {
+  border-color: rgba(3, 199, 90, .6);
+}
+
+.btn-primary {
+  padding: 10px 12px;
+  background: var(--accent);
+  color: var(--bg);
+  border: 0;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-primary:disabled {
+  opacity: .4;
+  cursor: default;
+}
+
+.btn-reset {
+  width: 100%;
+  padding: 10px 12px;
+  background: transparent;
+  border: 1px solid #c74c42;
+  border-radius: 8px;
+  color: #c74c42;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all .2s;
+}
+
+.btn-reset:hover {
+  background: rgba(199, 76, 66, .1);
+}
+
+.btn-reset.armed {
+  background: #c74c42;
+  color: #fff;
+}
+
+.hint span + kbd {
+  margin-left: 10px;
+}

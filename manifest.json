@@ -10,11 +10,13 @@
     "128": "icons/icon-128x128.png"
   },
   "permissions": [
-    "declarativeNetRequest"
+    "declarativeNetRequest",
+    "storage"
   ],
   "host_permissions": [
     "https://www.naver.com/*",
     "https://naver.com/*",
+    "https://ac.search.naver.com/*",
     "https://api.open-meteo.com/*"
   ],
   "declarative_net_request": {
