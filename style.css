@@ -241,6 +241,11 @@ input::-webkit-search-cancel-button {
   cursor: pointer;
 }
 
+/* display: grid가 hidden 속성을 덮어쓰지 않도록 */
+.clear-button[hidden] {
+  display: none;
+}
+
 .clear-button:hover {
   color: var(--text);
   background: #30333b;

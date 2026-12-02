@@ -27,6 +27,31 @@ const i18n = {
     news: "뉴스",
     map: "지도",
     webtoon: "웹툰",
+    clearQuery: "검색어 지우기",
+    searchLabel: "네이버 검색어",
+    placeholder: "검색어를 입력하세요",
+    openSettings: "설정 열기",
+    closeSettings: "설정 닫기",
+    myLocation: "내 위치",
+    weatherDetail: "네이버 날씨 자세히 보기",
+    minTemp: "최저",
+    maxTemp: "최고",
+    bgOpacityHint: "배경 이미지를 넣으면 조절할 수 있어요",
+    imageSaveFailed: "이미지를 저장하지 못했어요. 더 작은 이미지를 사용해 주세요.",
+    imageLoadFailed: "이미지를 불러오지 못했어요.",
+    wClear: "맑음",
+    wClearNight: "맑은 밤",
+    wMostlyClear: "대체로 맑음",
+    wPartlyCloudy: "구름 조금",
+    wOvercast: "흐림",
+    wFog: "안개",
+    wDrizzle: "이슬비",
+    wRain: "비",
+    wShowers: "소나기",
+    wSleet: "진눈깨비",
+    wSnow: "눈",
+    wThunder: "뇌우",
+    wClouds: "구름",
     dailyMessages: [
       "오늘도 화이팅! 당신은 충분히 잘하고 있어요.",
       "새로운 하루가 시작됐어요. 긍정적으로 즐겨봐요!",
@@ -74,6 +99,31 @@ const i18n = {
     news: "News",
     map: "Map",
     webtoon: "Webtoon",
+    clearQuery: "Clear search",
+    searchLabel: "NAVER search",
+    placeholder: "Search NAVER",
+    openSettings: "Open settings",
+    closeSettings: "Close settings",
+    myLocation: "My location",
+    weatherDetail: "See weather on NAVER",
+    minTemp: "Low",
+    maxTemp: "High",
+    bgOpacityHint: "Available when a background image is set",
+    imageSaveFailed: "Couldn't save the image. Please try a smaller one.",
+    imageLoadFailed: "Couldn't load the image.",
+    wClear: "Clear",
+    wClearNight: "Clear night",
+    wMostlyClear: "Mostly clear",
+    wPartlyCloudy: "Partly cloudy",
+    wOvercast: "Overcast",
+    wFog: "Fog",
+    wDrizzle: "Drizzle",
+    wRain: "Rain",
+    wShowers: "Showers",
+    wSleet: "Sleet",
+    wSnow: "Snow",
+    wThunder: "Thunderstorm",
+    wClouds: "Cloudy",
     dailyMessages: [
       "You're doing great today! Keep it up!",
       "A new day has begun. Enjoy it with positivity!",
@@ -121,6 +171,31 @@ const i18n = {
     news: "ニュース",
     map: "マップ",
     webtoon: "ウェブトゥーン",
+    clearQuery: "検索語をクリア",
+    searchLabel: "NAVER検索",
+    placeholder: "検索語を入力してください",
+    openSettings: "設定を開く",
+    closeSettings: "設定を閉じる",
+    myLocation: "現在地",
+    weatherDetail: "NAVERで天気を見る",
+    minTemp: "最低",
+    maxTemp: "最高",
+    bgOpacityHint: "背景画像を設定すると調整できます",
+    imageSaveFailed: "画像を保存できませんでした。小さい画像をお試しください。",
+    imageLoadFailed: "画像を読み込めませんでした。",
+    wClear: "晴れ",
+    wClearNight: "晴れた夜",
+    wMostlyClear: "おおむね晴れ",
+    wPartlyCloudy: "晴れ時々曇り",
+    wOvercast: "曇り",
+    wFog: "霧",
+    wDrizzle: "霧雨",
+    wRain: "雨",
+    wShowers: "にわか雨",
+    wSleet: "みぞれ",
+    wSnow: "雪",
+    wThunder: "雷雨",
+    wClouds: "曇り",
     dailyMessages: [
       "今日も頑張ってください！素晴らしい一日になります。",
       "新しい一日が始まりました。楽しく過ごしましょう！",
@@ -168,6 +243,31 @@ const i18n = {
     news: "新闻",
     map: "地图",
     webtoon: "网络漫画",
+    clearQuery: "清除搜索词",
+    searchLabel: "NAVER 搜索",
+    placeholder: "请输入搜索词",
+    openSettings: "打开设置",
+    closeSettings: "关闭设置",
+    myLocation: "我的位置",
+    weatherDetail: "在 NAVER 查看天气",
+    minTemp: "最低",
+    maxTemp: "最高",
+    bgOpacityHint: "设置背景图像后可调整",
+    imageSaveFailed: "无法保存图像，请使用较小的图像。",
+    imageLoadFailed: "无法加载图像。",
+    wClear: "晴",
+    wClearNight: "晴朗的夜晚",
+    wMostlyClear: "大部晴朗",
+    wPartlyCloudy: "少云",
+    wOvercast: "阴",
+    wFog: "雾",
+    wDrizzle: "毛毛雨",
+    wRain: "雨",
+    wShowers: "阵雨",
+    wSleet: "雨夹雪",
+    wSnow: "雪",
+    wThunder: "雷雨",
+    wClouds: "多云",
     dailyMessages: [
       "今天也要加油！你正在做得很好。",
       "新的一天开始了。让我们积极地享受它！",
@@ -209,6 +309,9 @@ const dateElement = document.getElementById("date");
 const queryInput = document.getElementById("query");
 const clearButton = document.getElementById("clearButton");
 const dailyMessageElement = document.getElementById("dailyMessage");
+const searchLabel = document.querySelector('label[for="query"]');
+const searchArea = document.querySelector(".search-area");
+const hintText = document.querySelector(".hint span");
 
 const weatherBadge = document.getElementById("weatherBadge");
 const weatherIcon = document.getElementById("weatherIcon");
@@ -234,12 +337,11 @@ const dateColorInput = document.getElementById("dateColorInput");
 const messageColorInput = document.getElementById("messageColorInput");
 const serviceColorInput = document.getElementById("serviceColorInput");
 
-const weekdays = {
-  ko: ["일요일", "월요일", "화요일", "수요일", "목요일", "금요일", "토요일"],
-  en: ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-  ja: ["日曜日", "月曜日", "火曜日", "水曜日", "木曜日", "金曜日", "土曜日"],
-  zh: ["星期日", "星期一", "星期二", "星期三", "星期四", "星期五", "星期六"]
-};
+const LOCALES = { ko: "ko-KR", en: "en-US", ja: "ja-JP", zh: "zh-CN" };
+
+function getLocale() {
+  return LOCALES[currentLanguage] || LOCALES.ko;
+}
 
 const fontMap = {
   inter: '"Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
@@ -258,24 +360,11 @@ const fontMap = {
    시간 및 날짜 업데이트
    ========================================================= */
 
-function getDateString(date, lang) {
-  const year = date.getFullYear();
-  const month = date.getMonth() + 1;
-  const day = date.getDate();
-  const dayName = weekdays[lang][date.getDay()];
-
-  if (lang === "ko") {
-    return `${year}년 ${month}월 ${day}일 ${dayName}`;
-  } else if (lang === "en") {
-    const monthNames = ["January", "February", "March", "April", "May", "June",
-      "July", "August", "September", "October", "November", "December"];
-    return `${monthNames[date.getMonth()]} ${day}, ${year} ${dayName}`;
-  } else if (lang === "ja") {
-    return `${year}年${month}月${day}日 ${dayName}`;
-  } else if (lang === "zh") {
-    return `${year}年${month}月${day}日 ${dayName}`;
-  }
-  return "";
+function getDateString(date) {
+  // 언어별 날짜 표기는 브라우저 Intl에 맡김 (예: 2026년 12월 2일 수요일 / Wednesday, December 2, 2026)
+  return new Intl.DateTimeFormat(getLocale(), {
+    year: "numeric", month: "long", day: "numeric", weekday: "long"
+  }).format(date);
 }
 
 function updateDateTime() {
@@ -291,15 +380,13 @@ function updateDateTime() {
     clockElement.textContent = `${displayHours}:${minutes}`;
     ampmElement.textContent = ampm;
   } else {
-    clockElement.textContent = new Intl.DateTimeFormat(currentLanguage === "ko" ? "ko-KR" :
-      currentLanguage === "en" ? "en-US" :
-      currentLanguage === "ja" ? "ja-JP" : "zh-CN", {
+    clockElement.textContent = new Intl.DateTimeFormat(getLocale(), {
       hour: "2-digit", minute: "2-digit", hour12: false
     }).format(now);
     ampmElement.textContent = '';
   }
 
-  dateElement.textContent = getDateString(now, currentLanguage);
+  dateElement.textContent = getDateString(now);
 }
 
 /* =========================================================
@@ -307,20 +394,20 @@ function updateDateTime() {
    ========================================================= */
 
 function getDailyMessage() {
+  // 문장 대신 "번호"를 하루 단위로 저장 → 언어를 바꿔도 같은 문구가 해당 언어로 표시됨
   const today = new Date().toDateString();
-  const cached = localStorage.getItem("naver_minimal_message_date");
-  const cachedMessage = localStorage.getItem("naver_minimal_message");
+  const messages = i18n[currentLanguage]?.dailyMessages || i18n.ko.dailyMessages;
+  const cachedDate = localStorage.getItem("naver_minimal_message_date");
+  let index = parseInt(localStorage.getItem("naver_minimal_message_index"), 10);
 
-  if (cached === today && cachedMessage) {
-    return cachedMessage;
+  if (cachedDate !== today || !(index >= 0 && index < messages.length)) {
+    index = Math.floor(Math.random() * messages.length);
+    localStorage.setItem("naver_minimal_message_date", today);
+    localStorage.setItem("naver_minimal_message_index", String(index));
   }
+  localStorage.removeItem("naver_minimal_message"); // 예전 버전 캐시 정리
 
-  const messages = i18n[currentLanguage].dailyMessages;
-  const randomMessage = messages[Math.floor(Math.random() * messages.length)];
-  localStorage.setItem("naver_minimal_message_date", today);
-  localStorage.setItem("naver_minimal_message", randomMessage);
-
-  return randomMessage;
+  return messages[index];
 }
 
 function updateDailyMessage() {
@@ -347,8 +434,19 @@ function updateUITexts() {
   document.getElementById("serviceColorLabel").textContent = t("serviceColor");
   document.getElementById("timeFormatLabel").textContent = t("timeFormat");
   clearBgBtn.textContent = t("clearImage");
-  clearButton.setAttribute("aria-label", t("clearImage"));
-  settingsToggle.setAttribute("aria-label", t("settings"));
+  clearBgBtn.setAttribute("aria-label", t("clearImage"));
+  settingsToggle.setAttribute("aria-label", t("openSettings"));
+  settingsToggle.setAttribute("title", t("settings"));
+  settingsClose.setAttribute("aria-label", t("closeSettings"));
+
+  // 검색 영역
+  document.documentElement.lang = currentLanguage;
+  clearButton.setAttribute("aria-label", t("clearQuery"));
+  queryInput.placeholder = t("placeholder");
+  searchLabel.textContent = t("searchLabel");
+  searchArea.setAttribute("aria-label", t("searchLabel"));
+  hintText.textContent = t("enterSearch");
+  bgOpacitySlider.title = bgOpacitySlider.disabled ? t("bgOpacityHint") : "";
 
   // 서비스 링크 라벨 및 title 업데이트
   const serviceLinks = document.querySelectorAll(".service-item");
@@ -378,9 +476,11 @@ function setLanguage(lang) {
   // 날짜 및 응원문구 업데이트
   updateDateTime();
 
-  // 언어 변경 시 응원문구 캐시 초기화해서 새 언어의 메시지 선택
-  localStorage.removeItem("naver_minimal_message");
+  // 오늘의 응원문구를 새 언어로 다시 표시
   updateDailyMessage();
+
+  // 날씨 문구도 새 언어로 다시 표시
+  renderCachedWeather();
 }
 
 langButtons.forEach(btn => {
@@ -509,10 +609,14 @@ serviceColorInput.addEventListener("change", (e) => {
    배경화면 커스텀
    ========================================================= */
 
+const BG_IMAGE_KEY = "naver_minimal_bg_image";
+const bgImageStatus = document.getElementById("bgImageStatus");
+const opacityControl = document.querySelector(".opacity-control");
+
 function loadBackgroundSettings() {
   const bgColor = localStorage.getItem("naver_minimal_bg_color") || "#101114";
   const bgOpacity = localStorage.getItem("naver_minimal_bg_opacity") || "100";
-  const bgImageBase64 = localStorage.getItem("naver_minimal_bg_image");
+  const bgImageBase64 = localStorage.getItem(BG_IMAGE_KEY);
 
   bgColorInput.value = bgColor;
   bgOpacitySlider.value = bgOpacity;
@@ -521,8 +625,15 @@ function loadBackgroundSettings() {
   applyBackgroundSettings(bgColor, bgOpacity, bgImageBase64);
 }
 
+function hexToRgb(hex) {
+  const m = /^#?([0-9a-f]{6})$/i.exec(hex || "");
+  if (!m) return { r: 16, g: 17, b: 20 };
+  const n = parseInt(m[1], 16);
+  return { r: (n >> 16) & 255, g: (n >> 8) & 255, b: n & 255 };
+}
+
 function applyBackgroundSettings(bgColor, bgOpacity, bgImageBase64) {
-  const opacity = parseInt(bgOpacity) / 100;
+  const opacity = parseInt(bgOpacity, 10) / 100;
   bodyElement.style.background = bgColor;
 
   if (bgImageBase64) {
@@ -530,42 +641,116 @@ function applyBackgroundSettings(bgColor, bgOpacity, bgImageBase64) {
     bodyElement.style.backgroundSize = "cover";
     bodyElement.style.backgroundPosition = "center";
     bodyElement.style.backgroundAttachment = "fixed";
-    document.documentElement.style.setProperty("--bg-overlay", `rgba(16, 17, 20, ${1 - opacity})`);
+    // 이미지 위에 "선택한 배경색"을 덮어서 투명도를 표현 (예전엔 검정색 고정이었음)
+    const { r, g, b } = hexToRgb(bgColor);
+    document.documentElement.style.setProperty("--bg-overlay", `rgba(${r}, ${g}, ${b}, ${1 - opacity})`);
   } else {
     bodyElement.style.backgroundImage = "none";
     document.documentElement.style.setProperty("--bg-overlay", "transparent");
   }
+
+  // 투명도는 배경 이미지가 있을 때만 의미가 있으므로 이미지가 없으면 비활성화
+  const disabled = !bgImageBase64;
+  bgOpacitySlider.disabled = disabled;
+  if (opacityControl) opacityControl.style.opacity = disabled ? "0.4" : "";
+  bgOpacitySlider.title = disabled ? t("bgOpacityHint") : "";
+}
+
+function showBgImageStatus(message) {
+  if (!bgImageStatus) return;
+  bgImageStatus.textContent = message || "";
+  bgImageStatus.hidden = !message;
 }
 
 bgColorInput.addEventListener("change", (e) => {
   const color = e.target.value;
   localStorage.setItem("naver_minimal_bg_color", color);
-  applyBackgroundSettings(color, bgOpacitySlider.value, localStorage.getItem("naver_minimal_bg_image"));
+  applyBackgroundSettings(color, bgOpacitySlider.value, localStorage.getItem(BG_IMAGE_KEY));
 });
 
 bgOpacitySlider.addEventListener("input", (e) => {
   const opacity = e.target.value;
   opacityValue.textContent = `${opacity}%`;
   localStorage.setItem("naver_minimal_bg_opacity", opacity);
-  applyBackgroundSettings(bgColorInput.value, opacity, localStorage.getItem("naver_minimal_bg_image"));
+  applyBackgroundSettings(bgColorInput.value, opacity, localStorage.getItem(BG_IMAGE_KEY));
 });
 
-bgImageInput.addEventListener("change", (e) => {
+/* 큰 사진을 그대로 base64로 저장하면 localStorage 한도(약 5MB)를 넘기므로
+   화면 크기에 맞게 줄이고 JPEG로 압축한 뒤 저장한다. */
+const BG_MAX_SIDE = 1920;
+const BG_MAX_CHARS = 3_500_000; // 다른 설정 공간을 남겨두기 위한 여유 한도
+
+function loadImageFromFile(file) {
+  return new Promise((resolve, reject) => {
+    const url = URL.createObjectURL(file);
+    const img = new Image();
+    img.onload = () => { URL.revokeObjectURL(url); resolve(img); };
+    img.onerror = () => { URL.revokeObjectURL(url); reject(new Error("image decode failed")); };
+    img.src = url;
+  });
+}
+
+function encodeImage(img, maxSide, quality) {
+  const scale = Math.min(1, maxSide / Math.max(img.naturalWidth, img.naturalHeight));
+  const canvas = document.createElement("canvas");
+  canvas.width = Math.max(1, Math.round(img.naturalWidth * scale));
+  canvas.height = Math.max(1, Math.round(img.naturalHeight * scale));
+  const ctx = canvas.getContext("2d");
+  // 투명 PNG가 JPEG 변환 시 검게 변하지 않도록 배경색으로 먼저 채움
+  ctx.fillStyle = bgColorInput.value || "#101114";
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+  ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+  return canvas.toDataURL("image/jpeg", quality);
+}
+
+async function compressImage(file) {
+  const img = await loadImageFromFile(file);
+  const attempts = [
+    [BG_MAX_SIDE, 0.85],
+    [BG_MAX_SIDE, 0.7],
+    [1280, 0.7],
+    [1280, 0.5]
+  ];
+  let dataUrl = "";
+  for (const [side, quality] of attempts) {
+    dataUrl = encodeImage(img, side, quality);
+    if (dataUrl.length <= BG_MAX_CHARS) return dataUrl;
+  }
+  return dataUrl;
+}
+
+bgImageInput.addEventListener("change", async (e) => {
   const file = e.target.files[0];
   if (!file) return;
+  showBgImageStatus("");
 
-  const reader = new FileReader();
-  reader.onload = (event) => {
-    const imageData = event.target.result;
-    localStorage.setItem("naver_minimal_bg_image", imageData);
-    applyBackgroundSettings(bgColorInput.value, bgOpacitySlider.value, imageData);
-  };
-  reader.readAsDataURL(file);
+  let imageData;
+  try {
+    imageData = await compressImage(file);
+  } catch (error) {
+    console.warn("배경 이미지 처리 실패:", error);
+    showBgImageStatus(t("imageLoadFailed"));
+    bgImageInput.value = "";
+    return;
+  }
+
+  try {
+    localStorage.setItem(BG_IMAGE_KEY, imageData);
+  } catch (error) {
+    // QuotaExceededError 등: 저장 실패를 사용자에게 알려줌
+    console.warn("배경 이미지 저장 실패:", error);
+    showBgImageStatus(t("imageSaveFailed"));
+    bgImageInput.value = "";
+    return;
+  }
+
+  applyBackgroundSettings(bgColorInput.value, bgOpacitySlider.value, imageData);
 });
 
 clearBgBtn.addEventListener("click", () => {
-  localStorage.removeItem("naver_minimal_bg_image");
+  localStorage.removeItem(BG_IMAGE_KEY);
   bgImageInput.value = "";
+  showBgImageStatus("");
   applyBackgroundSettings(bgColorInput.value, bgOpacitySlider.value, null);
 });
 
@@ -617,26 +802,29 @@ document.getElementById("searchForm").addEventListener("submit", event => {
    ========================================================= */
 
 const KOREAN_CITIES = [
-  { name: "서울", lat: 37.5665, lon: 126.9780 },
-  { name: "인천", lat: 37.4563, lon: 126.7052 },
-  { name: "수원", lat: 37.2636, lon: 127.0286 },
-  { name: "춘천", lat: 37.8813, lon: 127.7298 },
-  { name: "강릉", lat: 37.7519, lon: 128.8761 },
-  { name: "대전", lat: 36.3504, lon: 127.3845 },
-  { name: "청주", lat: 36.6424, lon: 127.4890 },
-  { name: "세종", lat: 36.4800, lon: 127.2890 },
-  { name: "대구", lat: 35.8714, lon: 128.6014 },
-  { name: "포항", lat: 36.0190, lon: 129.3435 },
-  { name: "부산", lat: 35.1796, lon: 129.0756 },
-  { name: "울산", lat: 35.5384, lon: 129.3114 },
-  { name: "창원", lat: 35.2280, lon: 128.6811 },
-  { name: "전주", lat: 35.8242, lon: 127.1480 },
-  { name: "광주", lat: 35.1595, lon: 126.8526 },
-  { name: "목포", lat: 34.8118, lon: 126.3922 },
-  { name: "여수", lat: 34.7604, lon: 127.6622 },
-  { name: "제주", lat: 33.4996, lon: 126.5312 }
+  { ko: "서울", en: "Seoul", ja: "ソウル", zh: "首尔", lat: 37.5665, lon: 126.978 },
+  { ko: "인천", en: "Incheon", ja: "仁川", zh: "仁川", lat: 37.4563, lon: 126.7052 },
+  { ko: "수원", en: "Suwon", ja: "水原", zh: "水原", lat: 37.2636, lon: 127.0286 },
+  { ko: "춘천", en: "Chuncheon", ja: "春川", zh: "春川", lat: 37.8813, lon: 127.7298 },
+  { ko: "강릉", en: "Gangneung", ja: "江陵", zh: "江陵", lat: 37.7519, lon: 128.8761 },
+  { ko: "대전", en: "Daejeon", ja: "大田", zh: "大田", lat: 36.3504, lon: 127.3845 },
+  { ko: "청주", en: "Cheongju", ja: "清州", zh: "清州", lat: 36.6424, lon: 127.489 },
+  { ko: "세종", en: "Sejong", ja: "世宗", zh: "世宗", lat: 36.48, lon: 127.289 },
+  { ko: "대구", en: "Daegu", ja: "大邱", zh: "大邱", lat: 35.8714, lon: 128.6014 },
+  { ko: "포항", en: "Pohang", ja: "浦項", zh: "浦项", lat: 36.019, lon: 129.3435 },
+  { ko: "부산", en: "Busan", ja: "釜山", zh: "釜山", lat: 35.1796, lon: 129.0756 },
+  { ko: "울산", en: "Ulsan", ja: "蔚山", zh: "蔚山", lat: 35.5384, lon: 129.3114 },
+  { ko: "창원", en: "Changwon", ja: "昌原", zh: "昌原", lat: 35.228, lon: 128.6811 },
+  { ko: "전주", en: "Jeonju", ja: "全州", zh: "全州", lat: 35.8242, lon: 127.148 },
+  { ko: "광주", en: "Gwangju", ja: "光州", zh: "光州", lat: 35.1595, lon: 126.8526 },
+  { ko: "목포", en: "Mokpo", ja: "木浦", zh: "木浦", lat: 34.8118, lon: 126.3922 },
+  { ko: "여수", en: "Yeosu", ja: "麗水", zh: "丽水", lat: 34.7604, lon: 127.6622 },
+  { ko: "제주", en: "Jeju", ja: "済州", zh: "济州", lat: 33.4996, lon: 126.5312 }
 ];
 
+const MY_LOCATION = "my-location";
+
+// 가장 가까운 도시의 "키"(한국어 이름)를 반환. 화면 표시는 렌더링 시점에 언어별로 변환.
 function getNearestCity(lat, lon) {
   let closest = KOREAN_CITIES[0];
   let minDistance = Infinity;
@@ -647,59 +835,94 @@ function getNearestCity(lat, lon) {
       closest = city;
     }
   }
-  return minDistance < 1.6 ? closest.name : "내 위치";
+  return minDistance < 1.6 ? closest.ko : MY_LOCATION;
+}
+
+function getCityDisplayName(cityKey) {
+  if (!cityKey || cityKey === MY_LOCATION || cityKey === "내 위치") return t("myLocation");
+  const city = KOREAN_CITIES.find(c => c.ko === cityKey);
+  return city ? (city[currentLanguage] || city.ko) : cityKey;
 }
 
 function getWeatherMeta(code, isDay = 1) {
   if (code === 0) {
     return isDay
-      ? { text: "맑음", svg: `<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>` }
-      : { text: "맑은 밤", svg: `<svg viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>` };
+      ? { key: "wClear", svg: `<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>` }
+      : { key: "wClearNight", svg: `<svg viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>` };
   }
   if (code === 1 || code === 2) {
     return isDay
-      ? { text: code === 1 ? "대체로 맑음" : "구름 조금", svg: `<svg viewBox="0 0 24 24"><path d="M12 2v2M4.93 4.93l1.41 1.41M20 12h2M19.07 4.93l-1.41 1.41"></path><path d="M15.5 12A4.5 4.5 0 0 0 8 13.5"></path><path d="M17.5 19H9a5 5 0 0 1 0-10c.34 0 .67.04 1 .1A6 6 0 0 1 20 14.5a4.5 4.5 0 0 1-2.5 4.5Z"></path></svg>` }
-      : { text: "구름 조금", svg: `<svg viewBox="0 0 24 24"><path d="M11 5a5 5 0 0 0 5 5 5 5 0 0 0 4-2"></path><path d="M17.5 19H9a5 5 0 0 1 0-10c.34 0 .67.04 1 .1A6 6 0 0 1 20 14.5a4.5 4.5 0 0 1-2.5 4.5Z"></path></svg>` };
+      ? { key: code === 1 ? "wMostlyClear" : "wPartlyCloudy", svg: `<svg viewBox="0 0 24 24"><path d="M12 2v2M4.93 4.93l1.41 1.41M20 12h2M19.07 4.93l-1.41 1.41"></path><path d="M15.5 12A4.5 4.5 0 0 0 8 13.5"></path><path d="M17.5 19H9a5 5 0 0 1 0-10c.34 0 .67.04 1 .1A6 6 0 0 1 20 14.5a4.5 4.5 0 0 1-2.5 4.5Z"></path></svg>` }
+      : { key: "wPartlyCloudy", svg: `<svg viewBox="0 0 24 24"><path d="M11 5a5 5 0 0 0 5 5 5 5 0 0 0 4-2"></path><path d="M17.5 19H9a5 5 0 0 1 0-10c.34 0 .67.04 1 .1A6 6 0 0 1 20 14.5a4.5 4.5 0 0 1-2.5 4.5Z"></path></svg>` };
   }
   if (code === 3) {
-    return { text: "흐림", svg: `<svg viewBox="0 0 24 24"><path d="M17.5 19H9a5 5 0 0 1 0-10c.34 0 .67.04 1 .1A6 6 0 0 1 20 14.5a4.5 4.5 0 0 1-2.5 4.5Z"></path></svg>` };
+    return { key: "wOvercast", svg: `<svg viewBox="0 0 24 24"><path d="M17.5 19H9a5 5 0 0 1 0-10c.34 0 .67.04 1 .1A6 6 0 0 1 20 14.5a4.5 4.5 0 0 1-2.5 4.5Z"></path></svg>` };
   }
   if (code === 45 || code === 48) {
-    return { text: "안개", svg: `<svg viewBox="0 0 24 24"><path d="M4 10h16M4 14h16M7 18h10M6 6h12"></path></svg>` };
+    return { key: "wFog", svg: `<svg viewBox="0 0 24 24"><path d="M4 10h16M4 14h16M7 18h10M6 6h12"></path></svg>` };
   }
   if ([51, 53, 55].includes(code)) {
-    return { text: "이슬비", svg: `<svg viewBox="0 0 24 24"><path d="M20 14.5A4.5 4.5 0 0 0 17.5 10H16a6 6 0 0 0-11.8 1.5A5 5 0 0 0 7 19h10"></path><line x1="8" y1="19" x2="7" y2="21"></line><line x1="12" y1="19" x2="11" y2="21"></line><line x1="16" y1="19" x2="15" y2="21"></line></svg>` };
+    return { key: "wDrizzle", svg: `<svg viewBox="0 0 24 24"><path d="M20 14.5A4.5 4.5 0 0 0 17.5 10H16a6 6 0 0 0-11.8 1.5A5 5 0 0 0 7 19h10"></path><line x1="8" y1="19" x2="7" y2="21"></line><line x1="12" y1="19" x2="11" y2="21"></line><line x1="16" y1="19" x2="15" y2="21"></line></svg>` };
   }
   if ([61, 63, 65, 80, 81, 82].includes(code)) {
-    return { text: code >= 80 ? "소나기" : "비", svg: `<svg viewBox="0 0 24 24"><path d="M20 14.5A4.5 4.5 0 0 0 17.5 10H16a6 6 0 0 0-11.8 1.5A5 5 0 0 0 7 19h10"></path><line x1="8" y1="19" x2="6" y2="22"></line><line x1="12" y1="19" x2="10" y2="22"></line><line x1="16" y1="19" x2="14" y2="22"></line></svg>` };
+    return { key: code >= 80 ? "wShowers" : "wRain", svg: `<svg viewBox="0 0 24 24"><path d="M20 14.5A4.5 4.5 0 0 0 17.5 10H16a6 6 0 0 0-11.8 1.5A5 5 0 0 0 7 19h10"></path><line x1="8" y1="19" x2="6" y2="22"></line><line x1="12" y1="19" x2="10" y2="22"></line><line x1="16" y1="19" x2="14" y2="22"></line></svg>` };
   }
   if (code === 66 || code === 67) {
-    return { text: "진눈깨비", svg: `<svg viewBox="0 0 24 24"><path d="M20 14.5A4.5 4.5 0 0 0 17.5 10H16a6 6 0 0 0-11.8 1.5A5 5 0 0 0 7 19h10"></path><line x1="9" y1="19" x2="7" y2="22"></line><circle cx="14" cy="21" r="1" fill="currentColor"></circle></svg>` };
+    return { key: "wSleet", svg: `<svg viewBox="0 0 24 24"><path d="M20 14.5A4.5 4.5 0 0 0 17.5 10H16a6 6 0 0 0-11.8 1.5A5 5 0 0 0 7 19h10"></path><line x1="9" y1="19" x2="7" y2="22"></line><circle cx="14" cy="21" r="1" fill="currentColor"></circle></svg>` };
   }
   if ([71, 73, 75, 77, 85, 86].includes(code)) {
-    return { text: "눈", svg: `<svg viewBox="0 0 24 24"><path d="M20 14.5A4.5 4.5 0 0 0 17.5 10H16a6 6 0 0 0-11.8 1.5A5 5 0 0 0 7 19h10"></path><circle cx="8" cy="21" r="1.2" fill="currentColor"></circle><circle cx="12" cy="21" r="1.2" fill="currentColor"></circle><circle cx="16" cy="21" r="1.2" fill="currentColor"></circle></svg>` };
+    return { key: "wSnow", svg: `<svg viewBox="0 0 24 24"><path d="M20 14.5A4.5 4.5 0 0 0 17.5 10H16a6 6 0 0 0-11.8 1.5A5 5 0 0 0 7 19h10"></path><circle cx="8" cy="21" r="1.2" fill="currentColor"></circle><circle cx="12" cy="21" r="1.2" fill="currentColor"></circle><circle cx="16" cy="21" r="1.2" fill="currentColor"></circle></svg>` };
   }
   if ([95, 96, 99].includes(code)) {
-    return { text: "뇌우", svg: `<svg viewBox="0 0 24 24"><path d="M20 14.5A4.5 4.5 0 0 0 17.5 10H16a6 6 0 0 0-11.8 1.5A5 5 0 0 0 7 19h5"></path><path d="m13 15-3 5h4l-2 4 6-7h-4l2-2h-3z" fill="currentColor"></path></svg>` };
+    return { key: "wThunder", svg: `<svg viewBox="0 0 24 24"><path d="M20 14.5A4.5 4.5 0 0 0 17.5 10H16a6 6 0 0 0-11.8 1.5A5 5 0 0 0 7 19h5"></path><path d="m13 15-3 5h4l-2 4 6-7h-4l2-2h-3z" fill="currentColor"></path></svg>` };
   }
-  return { text: "구름", svg: `<svg viewBox="0 0 24 24"><path d="M17.5 19H9a5 5 0 0 1 0-10c.34 0 .67.04 1 .1A6 6 0 0 1 20 14.5a4.5 4.5 0 0 1-2.5 4.5Z"></path></svg>` };
+  return { key: "wClouds", svg: `<svg viewBox="0 0 24 24"><path d="M17.5 19H9a5 5 0 0 1 0-10c.34 0 .67.04 1 .1A6 6 0 0 1 20 14.5a4.5 4.5 0 0 1-2.5 4.5Z"></path></svg>` };
 }
+
+const WEATHER_CACHE_KEY = "naver_minimal_weather";
+const WEATHER_CACHE_DURATION = 25 * 60 * 1000;
+const WEATHER_CHECK_INTERVAL = 5 * 60 * 1000;
 
 function renderWeather(data) {
   const meta = getWeatherMeta(data.code, data.isDay);
+  const text = t(meta.key);
+  const cityKey = data.cityKey || data.cityName; // cityName: 예전 버전 캐시 호환
+  const cityLabel = getCityDisplayName(cityKey);
+  const temp = Math.round(data.temp);
+
   weatherIcon.innerHTML = meta.svg;
-  weatherTemp.textContent = `${Math.round(data.temp)}°`;
-  weatherDesc.textContent = meta.text;
-  weatherCity.textContent = data.cityName ? `(${data.cityName})` : "";
+  weatherTemp.textContent = `${temp}°`;
+  weatherDesc.textContent = text;
+  weatherCity.textContent = `(${cityLabel})`;
 
   const minMaxText = (data.minTemp !== undefined && data.maxTemp !== undefined)
-    ? `\n최저 ${data.minTemp}° / 최고 ${data.maxTemp}°`
+    ? `\n${t("minTemp")} ${data.minTemp}° / ${t("maxTemp")} ${data.maxTemp}°`
     : "";
-  weatherBadge.title = `네이버 날씨 자세히 보기\n${data.cityName || "내 위치"} · ${meta.text} ${Math.round(data.temp)}°C${minMaxText}`;
-  weatherBadge.href = `https://search.naver.com/search.naver?query=${encodeURIComponent((data.cityName || "") + " 날씨")}`;
+  weatherBadge.title = `${t("weatherDetail")}\n${cityLabel} · ${text} ${temp}°C${minMaxText}`;
+
+  // 네이버 검색은 한국어 검색어가 가장 정확하므로 링크는 항상 한국어로
+  const isKnownCity = KOREAN_CITIES.some(c => c.ko === cityKey);
+  const query = isKnownCity ? `${cityKey} 날씨` : "날씨";
+  weatherBadge.href = `https://search.naver.com/search.naver?query=${encodeURIComponent(query)}`;
 }
 
-async function fetchWeather(lat, lon, cityName) {
+function readWeatherCache() {
+  const cached = localStorage.getItem(WEATHER_CACHE_KEY);
+  if (!cached) return null;
+  try {
+    return JSON.parse(cached);
+  } catch (e) {
+    localStorage.removeItem(WEATHER_CACHE_KEY);
+    return null;
+  }
+}
+
+function renderCachedWeather() {
+  const data = readWeatherCache();
+  if (data) renderWeather(data);
+}
+
+async function fetchWeather(lat, lon, cityKey) {
   try {
     const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,weather_code,is_day&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=Asia%2FSeoul`;
     const res = await fetch(url);
@@ -711,49 +934,43 @@ async function fetchWeather(lat, lon, cityName) {
       isDay: json.current.is_day !== undefined ? json.current.is_day : 1,
       maxTemp: Math.round(json.daily.temperature_2m_max[0]),
       minTemp: Math.round(json.daily.temperature_2m_min[0]),
-      cityName: cityName,
+      cityKey: cityKey,
       updatedAt: Date.now()
     };
-    localStorage.setItem("naver_minimal_weather", JSON.stringify(data));
+    localStorage.setItem(WEATHER_CACHE_KEY, JSON.stringify(data));
     renderWeather(data);
   } catch (error) {
     console.warn("날씨 정보를 불러오는 중 오류가 발생했습니다:", error);
   }
 }
 
-function initWeather() {
-  const CACHE_DURATION = 25 * 60 * 1000;
-  const cached = localStorage.getItem("naver_minimal_weather");
-  let hasValidCache = false;
+let weatherRequestPending = false;
 
-  if (cached) {
-    try {
-      const data = JSON.parse(cached);
-      renderWeather(data);
-      if (Date.now() - data.updatedAt < CACHE_DURATION) {
-        hasValidCache = true;
-      }
-    } catch (e) {
-      localStorage.removeItem("naver_minimal_weather");
-    }
+function initWeather() {
+  const data = readWeatherCache();
+  if (data) {
+    renderWeather(data);
+    if (Date.now() - data.updatedAt < WEATHER_CACHE_DURATION) return;
   }
 
-  if (hasValidCache) return;
+  // 위치 권한 응답을 기다리는 중에 중복 요청하지 않도록
+  if (weatherRequestPending) return;
+  weatherRequestPending = true;
+  const seoul = KOREAN_CITIES[0];
+  const done = (lat, lon, cityKey) =>
+    fetchWeather(lat, lon, cityKey).finally(() => { weatherRequestPending = false; });
 
   if ("geolocation" in navigator) {
     navigator.geolocation.getCurrentPosition(
       position => {
         const { latitude, longitude } = position.coords;
-        const cityName = getNearestCity(latitude, longitude);
-        fetchWeather(latitude, longitude, cityName);
+        done(latitude, longitude, getNearestCity(latitude, longitude));
       },
-      () => {
-        fetchWeather(37.5665, 126.9780, "서울");
-      },
+      () => done(seoul.lat, seoul.lon, seoul.ko),
       { timeout: 6000, maximumAge: 600000 }
     );
   } else {
-    fetchWeather(37.5665, 126.9780, "서울");
+    done(seoul.lat, seoul.lon, seoul.ko);
   }
 }
 
@@ -786,7 +1003,8 @@ function init() {
 
   // 날씨 초기화
   initWeather();
-  setInterval(initWeather, 20 * 60 * 1000);
+  // 캐시 만료 여부를 5분마다 확인 → 25분 캐시가 끝나면 늦어도 5분 안에 갱신
+  setInterval(initWeather, WEATHER_CHECK_INTERVAL);
 }
 
 init();
