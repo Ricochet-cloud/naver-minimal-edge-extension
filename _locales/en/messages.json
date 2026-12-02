@@ -1,0 +1,10 @@
+{
+  "extensionName": {
+    "message": "NAVER Minimal",
+    "description": "Extension name"
+  },
+  "extensionDescription": {
+    "message": "Turns the busy NAVER homepage into a clean screen with a clock, weather and search box, plus suggestions and custom shortcuts.",
+    "description": "Short description (max 132 chars)"
+  }
+}

@@ -1,8 +1,9 @@
 {
   "manifest_version": 3,
-  "name": "NAVER Minimal",
-  "version": "1.2.0",
-  "description": "네이버 메인 페이지를 미니멀 검색 화면으로 바꿉니다.",
+  "name": "__MSG_extensionName__",
+  "version": "1.2.1",
+  "description": "__MSG_extensionDescription__",
+  "default_locale": "en",
   "icons": {
     "16": "icons/icon-16x16.png",
     "32": "icons/icon-32x32.png",

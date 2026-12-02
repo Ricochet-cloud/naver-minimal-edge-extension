@@ -1,0 +1,10 @@
+{
+  "extensionName": {
+    "message": "NAVER Minimal",
+    "description": "Extension name"
+  },
+  "extensionDescription": {
+    "message": "ごちゃごちゃしたNAVERのトップページを、時計・天気・検索窓だけのすっきりした画面に。検索候補とショートカット編集にも対応。",
+    "description": "Short description (max 132 chars)"
+  }
+}

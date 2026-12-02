@@ -18,7 +18,7 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       # 1. 태그와 manifest.json 버전이 같은지 확인 (실수로 버전을 안 올린 채 배포하는 것 방지)
       - name: Check manifest version

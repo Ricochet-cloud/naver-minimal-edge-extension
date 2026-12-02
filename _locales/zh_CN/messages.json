@@ -1,0 +1,10 @@
+{
+  "extensionName": {
+    "message": "NAVER Minimal",
+    "description": "Extension name"
+  },
+  "extensionDescription": {
+    "message": "把繁杂的 NAVER 首页变成只有时钟、天气和搜索框的简洁界面，支持搜索建议和自定义快捷方式。",
+    "description": "Short description (max 132 chars)"
+  }
+}
