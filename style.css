@@ -66,8 +66,9 @@ body::before {
 }
 
 .clock-wrapper {
-  position: relative;
-  display: inline-block;
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 6px;
 }
 
 .clock {
@@ -79,9 +80,6 @@ body::before {
 }
 
 .am-pm {
-  position: absolute;
-  bottom: 8px;
-  right: 2px;
   font-size: 11px;
   font-weight: 500;
   color: var(--muted);
@@ -89,7 +87,8 @@ body::before {
   letter-spacing: 0.08em;
   opacity: 0.7;
   font-variant-numeric: normal;
-  min-width: 18px;
+  line-height: 1;
+  margin-bottom: 6px;
 }
 
 /* 날짜 및 날씨 영역 */
@@ -737,8 +736,11 @@ kbd {
 
   .am-pm {
     font-size: 10px;
-    bottom: 6px;
-    right: 1px;
+    margin-bottom: 4px;
+  }
+
+  .clock-wrapper {
+    gap: 4px;
   }
   .meta-row {
     margin-top: 13px;
